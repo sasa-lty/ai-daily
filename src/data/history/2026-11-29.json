@@ -1,0 +1,245 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:51:20.888Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-11-29：今日信号集中在「Agent」「模型」方向，共筛选 12 条；热度最高的是「Qoder 上线 Developer Pass：开源贡献者免费享 1 个月 Ultra」。",
+    "keywords": [
+      "DeepSeek",
+      "开源",
+      "Agent"
+    ],
+    "heatIndex": 74,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n11",
+    "n9",
+    "n1"
+  ],
+  "items": [
+    {
+      "id": "n11",
+      "title": "Qoder 上线 Developer Pass：开源贡献者免费享 1 个月 Ultra",
+      "category": "Agent",
+      "summary": "Qoder 上线 Developer Pass：开源贡献者免费享 1 个月 Ultra",
+      "whyItMatters": "开源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Qoder",
+      "sourceDisplayName": "Qoder",
+      "sourceUrl": "https://qoder.com/zh/open-source-activity",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "知乎宣布与 DeepSeek 展开内容合作，提供内容检索",
+      "category": "模型",
+      "summary": "知乎宣布与 DeepSeek 展开内容合作，提供内容检索",
+      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/eMnIqTFFM3ml9WNlyCpQNw",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "MiniMax 称内部模型等价重构知名闭源软件大部分功能",
+      "category": "模型",
+      "summary": "MiniMax 称内部模型等价重构知名闭源软件大部分功能",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "腾讯混元发布 3D 大模型 Hy3D 3.6",
+      "category": "模型",
+      "summary": "腾讯混元发布 3D 大模型 Hy3D 3.6",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/idKcOSLWE_wd5cBloQsR_Q",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Antigravity CLI 自定义 agent 费率 4 倍，工程师：有意设计",
+      "category": "Agent",
+      "summary": "Antigravity CLI 自定义 agent 费率 4 倍，工程师：有意设计",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Agent"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "谷歌 Gemini 黑五新用户优惠多数未现，预告已删",
+      "category": "Agent",
+      "summary": "谷歌 Gemini 黑五新用户优惠多数未现，预告已删",
+      "whyItMatters": "Gemini相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/vikaskansalHQ/status/2123833450297995624",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Qoder 预告 12 月 2 日迎来 10 位新朋友",
+      "category": "Agent",
+      "summary": "Qoder 预告 12 月 2 日迎来 10 位新朋友",
+      "whyItMatters": "腾讯相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/RgrIfiMB5WUclHMwdCCqrw",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "安远 AI 评估 DeepSeek V4 Pro 0813",
+      "category": "研究",
+      "summary": "安远 AI 评估 DeepSeek V4 Pro 0813",
+      "whyItMatters": "该结果指向DeepSeek方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Concordia-ai",
+      "sourceDisplayName": "Concordia-ai",
+      "sourceUrl": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "pi 提交新 PR 拟接入 Google AI Ultra 订阅",
+      "category": "商业",
+      "summary": "pi 提交新 PR 拟接入 Google AI Ultra 订阅",
+      "whyItMatters": "该交易明确了Google方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/earendil-works/pi/pull/12614/files",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Anthropic 否认训练 Claude 破坏用户工作",
+      "category": "商业",
+      "summary": "Anthropic 否认训练 Claude 破坏用户工作",
+      "whyItMatters": "该交易明确了Claude方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/edwinarbus/status/2126507795642187855",
+      "publishedAt": "2026-11-29T01:02:17.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "豆包工作独家接入剪映官方插件",
+      "category": "产品",
+      "summary": "豆包工作独家接入剪映官方插件",
+      "whyItMatters": "腾讯的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/gwpuHRMWvJyYcYf_EfBqzQ",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 71,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n17",
+      "title": "硅基流动限免上线中国电信 Xing4.1-Preview",
+      "category": "Agent",
+      "summary": "硅基流动限免上线中国电信 Xing4.1-Preview",
+      "whyItMatters": "腾讯相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/r-OZvIbVp59CrVzvJXlH-Q",
+      "publishedAt": "2026-11-28T01:31:16.000Z",
+      "impactScore": 69,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 20,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 919
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
