@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:55:51.913Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-03：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「百度发布并开源 ERNIE Unlimited SVG，可本地运行」。",
+    "keywords": [
+      "开源",
+      "语音",
+      "GPT"
+    ],
+    "heatIndex": 79,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n6",
+    "n7",
+    "n1"
+  ],
+  "items": [
+    {
+      "id": "n6",
+      "title": "百度发布并开源 ERNIE Unlimited SVG，可本地运行",
+      "category": "模型",
+      "summary": "百度发布并开源 ERNIE Unlimited SVG，可本地运行",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 85,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "Google DeepMind 发布并开源 CellGemma，预测细胞反应",
+      "category": "模型",
+      "summary": "Google DeepMind 发布并开源 CellGemma，预测细胞反应",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 84,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "DeepMind",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Amazon 发布其首款自研开放权重模型 Ergo",
+      "category": "开源",
+      "summary": "Amazon 发布其首款自研开放权重模型 Ergo",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "Aboutamazon",
+      "sourceDisplayName": "Aboutamazon",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜",
+      "category": "模型",
+      "summary": "AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜",
+      "whyItMatters": "涉及Agent的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Agentscope",
+      "sourceDisplayName": "Agentscope",
+      "sourceUrl": "https://decisionplayground.agentscope.io/piccolo.html",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n35",
+      "title": "腾讯发布 AI 原生语音助手 Chatterfly，首发上线四端",
+      "category": "产品",
+      "summary": "腾讯发布 AI 原生语音助手 Chatterfly，首发上线四端",
+      "whyItMatters": "语音的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://chatterfly.tencent.com/",
+      "publishedAt": "2026-12-01T01:30:11.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作",
+      "category": "模型",
+      "summary": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/partners/aws",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "火山引擎推出豆包语音合成模型 Seed TTS 3.0",
+      "category": "模型",
+      "summary": "火山引擎推出豆包语音合成模型 Seed TTS 3.0",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/WRy4-LvJyKC5DBqgYq0LdQ",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n23",
+      "title": "Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则",
+      "category": "模型",
+      "summary": "Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则",
+      "whyItMatters": "涉及Anthropic的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Darioamodei",
+      "sourceDisplayName": "Darioamodei",
+      "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "publishedAt": "2026-12-01T01:30:11.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n26",
+      "title": "阶跃星辰上线旗舰模型 Step 5",
+      "category": "模型",
+      "summary": "阶跃星辰上线旗舰模型 Step 5",
+      "whyItMatters": "涉及Stepfun的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Stepfun",
+      "sourceDisplayName": "Stepfun",
+      "sourceUrl": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+      "publishedAt": "2026-12-01T01:30:11.000Z",
+      "impactScore": 76,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n34",
+      "title": "CapCut 宣布 ChatGPT 插件在美国上线",
+      "category": "产品",
+      "summary": "CapCut 宣布 ChatGPT 插件在美国上线",
+      "whyItMatters": "GPT的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Capcut",
+      "sourceDisplayName": "Capcut",
+      "sourceUrl": "https://capcut.com/resource/how-to-use-capcut-in-chatgpt",
+      "publishedAt": "2026-12-01T01:30:11.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Antigravity 重置 Gemini 配额，部分模型将退出",
+      "category": "模型",
+      "summary": "Antigravity 重置 Gemini 配额，部分模型将退出",
+      "whyItMatters": "涉及Gemini的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2127648858826223888",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "豆包工作发起医护专项计划，医生工作台全面上线",
+      "category": "产品",
+      "summary": "豆包工作发起医护专项计划，医生工作台全面上线",
+      "whyItMatters": "腾讯的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/cgx3JSGfSIy_H4oj9FajxA",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 46,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 924
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
