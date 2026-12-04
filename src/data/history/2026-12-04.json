@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:22:37.143Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-04：今日信号集中在「模型」「商业」方向，共筛选 12 条；热度最高的是「百度发布并开源 ERNIE Unlimited SVG，可本地运行」。",
+    "keywords": [
+      "开源",
+      "Google",
+      "OpenAI"
+    ],
+    "heatIndex": 76,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n30",
+    "n4",
+    "n22"
+  ],
+  "items": [
+    {
+      "id": "n30",
+      "title": "百度发布并开源 ERNIE Unlimited SVG，可本地运行",
+      "category": "模型",
+      "summary": "百度发布并开源 ERNIE Unlimited SVG，可本地运行",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Google 发布 Gemini 4 Live 对话与翻译模型",
+      "category": "模型",
+      "summary": "Google 发布 Gemini 4 Live 对话与翻译模型",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n22",
+      "title": "Jeff Dean 宣布 Discovery Loop 完成 12 亿美元种子轮融资",
+      "category": "商业",
+      "summary": "Jeff Dean 宣布 Discovery Loop 完成 12 亿美元种子轮融资",
+      "whyItMatters": "该交易明确了融资方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Discoveryloop",
+      "sourceDisplayName": "Discoveryloop",
+      "sourceUrl": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "融资"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n31",
+      "title": "Google DeepMind 发布并开源 CellGemma，预测细胞反应",
+      "category": "模型",
+      "summary": "Google DeepMind 发布并开源 CellGemma，预测细胞反应",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "DeepMind",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "智谱上线GLM-5.4 API",
+      "category": "模型",
+      "summary": "智谱上线GLM-5.4 API",
+      "whyItMatters": "涉及Bigmodel的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Bigmodel",
+      "sourceDisplayName": "Bigmodel",
+      "sourceUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 79,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
+      "title": "Amazon 发布其首款自研开放权重模型 Ergo",
+      "category": "开源",
+      "summary": "Amazon 发布其首款自研开放权重模型 Ergo",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "Aboutamazon",
+      "sourceDisplayName": "Aboutamazon",
+      "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n32",
+      "title": "AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜",
+      "category": "模型",
+      "summary": "AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜",
+      "whyItMatters": "涉及Agent的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Agentscope",
+      "sourceDisplayName": "Agentscope",
+      "sourceUrl": "https://decisionplayground.agentscope.io/piccolo.html",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Subquadratic 发布超长上下文推理模型 SubQ Savant",
+      "category": "模型",
+      "summary": "Subquadratic 发布超长上下文推理模型 SubQ Savant",
+      "whyItMatters": "涉及Subq的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Subq",
+      "sourceDisplayName": "Subq",
+      "sourceUrl": "https://subq.ai/introducing-subq-savant",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "蚂蚁百灵开源Ming-Image-0.2-Design-Layer模型",
+      "category": "模型",
+      "summary": "蚂蚁百灵开源Ming-Image-0.2-Design-Layer模型",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Modelscope",
+      "sourceDisplayName": "Modelscope",
+      "sourceUrl": "https://modelscope.cn/models/inclusionAI/Ming-Image-0.2-Design-Layer",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots",
+      "category": "模型",
+      "summary": "OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "Fish Audio 发布文字转语音模型 S3 Pro，支持 68 种语言",
+      "category": "模型",
+      "summary": "Fish Audio 发布文字转语音模型 S3 Pro，支持 68 种语言",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Fish",
+      "sourceDisplayName": "Fish",
+      "sourceUrl": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+      "publishedAt": "2026-12-03T01:33:04.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n28",
+      "title": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作",
+      "category": "模型",
+      "summary": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/business/partners/aws",
+      "publishedAt": "2026-12-02T01:47:12.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 46,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 926
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
