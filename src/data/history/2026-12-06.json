@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:00:11.271Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-06：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「Amazon 发布并开源 Chronos-3，可用自然语言引导预测」。",
+    "keywords": [
+      "开源",
+      "Anthropic",
+      "Grok"
+    ],
+    "heatIndex": 76,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n18",
+    "n3",
+    "n16"
+  ],
+  "items": [
+    {
+      "id": "n18",
+      "title": "Amazon 发布并开源 Chronos-3，可用自然语言引导预测",
+      "category": "模型",
+      "summary": "Amazon 发布并开源 Chronos-3，可用自然语言引导预测",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Amazon",
+      "sourceDisplayName": "Amazon",
+      "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "publishedAt": "2026-12-05T01:29:12.000Z",
+      "impactScore": 84,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "免费匿名模型 Tinsel Alpha 上线",
+      "category": "Agent",
+      "summary": "免费匿名模型 Tinsel Alpha 上线",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/OpenRouter/status/2129023077044670466",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n16",
+      "title": "Anthropic 公开 pretraining loss，含两款未发布模型",
+      "category": "模型",
+      "summary": "Anthropic 公开 pretraining loss，含两款未发布模型",
+      "whyItMatters": "涉及Anthropic的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "publishedAt": "2026-12-05T01:29:12.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Grok Bot 推出电话拨打功能可接入 Apple Health",
+      "category": "产品",
+      "summary": "Grok Bot 推出电话拨打功能可接入 Apple Health",
+      "whyItMatters": "Grok的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/bot/status/2128928386970255681",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Grok",
+        "Apple"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n17",
+      "title": "阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿",
+      "category": "开源",
+      "summary": "阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-05T01:29:12.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Qwen",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点",
+      "category": "模型",
+      "summary": "Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n19",
+      "title": "MagicPath 推出设计模型 Juice-1",
+      "category": "模型",
+      "summary": "MagicPath 推出设计模型 Juice-1",
+      "whyItMatters": "涉及Tryjuice的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Tryjuice",
+      "sourceDisplayName": "Tryjuice",
+      "sourceUrl": "https://tryjuice.ai/manifesto",
+      "publishedAt": "2026-12-05T01:29:12.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Antigravity 周活达 500 万，重置 Gemini 额度",
+      "category": "模型",
+      "summary": "Antigravity 周活达 500 万，重置 Gemini 额度",
+      "whyItMatters": "涉及Gemini的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2129336314948681895",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "Google DeepMind 发布 Formal Papers 论文形式化库",
+      "category": "研究",
+      "summary": "Google DeepMind 发布 Formal Papers 论文形式化库",
+      "whyItMatters": "该结果指向Google方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/google-deepmind/formal-papers",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "MiniMax携从业者发布FLE基准",
+      "category": "研究",
+      "summary": "MiniMax携从业者发布FLE基准",
+      "whyItMatters": "该结果指向Minimax方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Minimax",
+      "sourceDisplayName": "Minimax",
+      "sourceUrl": "https://www.minimax.io/blog/finance-last-exam",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 74,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n21",
+      "title": "Claude Code 桌面应用更新，多项新功能上线",
+      "category": "产品",
+      "summary": "Claude Code 桌面应用更新，多项新功能上线",
+      "whyItMatters": "Claude的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "publishedAt": "2026-12-05T01:29:12.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "Claude"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Antigravity 云端 Agent 新增定时任务与插件",
+      "category": "Agent",
+      "summary": "Antigravity 云端 Agent 新增定时任务与插件",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2129020812846125450",
+      "publishedAt": "2026-12-06T01:09:51.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Agent"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 34,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 928
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
