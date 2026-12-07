@@ -1,43 +1,73 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T08:00:11.271Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:48:41.484Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-06：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「Amazon 发布并开源 Chronos-3，可用自然语言引导预测」。",
+    "verdict": "2026-12-07：今日信号集中在「研究」「产品」方向，共筛选 12 条；热度最高的是「OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文」。",
     "keywords": [
-      "开源",
-      "Anthropic",
+      "Google",
+      "微软",
       "Grok"
     ],
-    "heatIndex": 76,
+    "heatIndex": 75,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n18",
-    "n3",
-    "n16"
+    "n1",
+    "n2",
+    "n4"
   ],
   "items": [
     {
-      "id": "n18",
-      "title": "Amazon 发布并开源 Chronos-3，可用自然语言引导预测",
-      "category": "模型",
-      "summary": "Amazon 发布并开源 Chronos-3，可用自然语言引导预测",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Amazon",
-      "sourceDisplayName": "Amazon",
-      "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-      "publishedAt": "2026-12-05T01:29:12.000Z",
-      "impactScore": 84,
+      "id": "n1",
+      "title": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文",
+      "category": "Agent",
+      "summary": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/opencode/status/2129650503659483168",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放",
+      "category": "产品",
+      "summary": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放",
+      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/MiniMax_Code/status/2129555398558634484",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比",
+      "category": "研究",
+      "summary": "微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比",
+      "whyItMatters": "该结果指向微软方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Snscratchpad",
+      "sourceDisplayName": "Snscratchpad",
+      "sourceUrl": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 80,
       "confidence": "high",
       "tags": [
-        "开源"
+        "微软"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n3",
+      "id": "n9",
       "title": "免费匿名模型 Tinsel Alpha 上线",
       "category": "Agent",
       "summary": "免费匿名模型 Tinsel Alpha 上线",
@@ -46,30 +76,28 @@
       "sourceDisplayName": "综合来源",
       "sourceUrl": "https://x.com/OpenRouter/status/2129023077044670466",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 81,
+      "impactScore": 77,
       "confidence": "high",
       "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n16",
-      "title": "Anthropic 公开 pretraining loss，含两款未发布模型",
-      "category": "模型",
-      "summary": "Anthropic 公开 pretraining loss，含两款未发布模型",
-      "whyItMatters": "涉及Anthropic的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "publishedAt": "2026-12-05T01:29:12.000Z",
-      "impactScore": 79,
+      "id": "n3",
+      "title": "MiniMax 创始人：M3 失败后全公司转向大模型，M4 或为国内最好模型",
+      "category": "研究",
+      "summary": "MiniMax 创始人：M3 失败后全公司转向大模型，M4 或为国内最好模型",
+      "whyItMatters": "该结果指向腾讯方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 74,
       "confidence": "high",
-      "tags": [
-        "Anthropic"
-      ],
+      "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n6",
+      "id": "n12",
       "title": "Grok Bot 推出电话拨打功能可接入 Apple Health",
       "category": "产品",
       "summary": "Grok Bot 推出电话拨打功能可接入 Apple Health",
@@ -78,7 +106,7 @@
       "sourceDisplayName": "综合来源",
       "sourceUrl": "https://x.com/bot/status/2128928386970255681",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 78,
+      "impactScore": 74,
       "confidence": "high",
       "tags": [
         "Grok",
@@ -87,25 +115,24 @@
       "aiEnhanced": false
     },
     {
-      "id": "n17",
-      "title": "阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿",
-      "category": "开源",
-      "summary": "阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿",
-      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
-      "sourceName": "Hugging Face",
-      "sourceDisplayName": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "publishedAt": "2026-12-05T01:29:12.000Z",
-      "impactScore": 78,
+      "id": "n5",
+      "title": "OpenCode 合并 Google AI Ultra 登录功能，仅限开发构建",
+      "category": "产品",
+      "summary": "OpenCode 合并 Google AI Ultra 登录功能，仅限开发构建",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/EvanOtero/status/2129387587781673245",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 72,
       "confidence": "high",
       "tags": [
-        "Qwen",
-        "开源"
+        "Google"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n1",
+      "id": "n7",
       "title": "Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点",
       "category": "模型",
       "summary": "Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点",
@@ -114,7 +141,7 @@
       "sourceDisplayName": "Anthropic",
       "sourceUrl": "https://anthropic.com/news/joint-statement-cryptography",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 76,
+      "impactScore": 72,
       "confidence": "high",
       "tags": [
         "OpenAI",
@@ -123,22 +150,22 @@
       "aiEnhanced": false
     },
     {
-      "id": "n19",
-      "title": "MagicPath 推出设计模型 Juice-1",
-      "category": "模型",
-      "summary": "MagicPath 推出设计模型 Juice-1",
-      "whyItMatters": "涉及Tryjuice的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Tryjuice",
-      "sourceDisplayName": "Tryjuice",
-      "sourceUrl": "https://tryjuice.ai/manifesto",
-      "publishedAt": "2026-12-05T01:29:12.000Z",
-      "impactScore": 76,
+      "id": "n6",
+      "title": "美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究",
+      "category": "安全",
+      "summary": "美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究",
+      "whyItMatters": "该动态划定了Reuters相关产品的合规边界与潜在限制，影响可用性预期。",
+      "sourceName": "Reuters",
+      "sourceDisplayName": "Reuters",
+      "sourceUrl": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 71,
       "confidence": "high",
       "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n2",
+      "id": "n8",
       "title": "Antigravity 周活达 500 万，重置 Gemini 额度",
       "category": "模型",
       "summary": "Antigravity 周活达 500 万，重置 Gemini 额度",
@@ -147,7 +174,7 @@
       "sourceDisplayName": "综合来源",
       "sourceUrl": "https://x.com/_mohansolo/status/2129336314948681895",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 75,
+      "impactScore": 71,
       "confidence": "high",
       "tags": [
         "Gemini"
@@ -155,7 +182,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n9",
+      "id": "n15",
       "title": "Google DeepMind 发布 Formal Papers 论文形式化库",
       "category": "研究",
       "summary": "Google DeepMind 发布 Formal Papers 论文形式化库",
@@ -164,7 +191,7 @@
       "sourceDisplayName": "GitHub",
       "sourceUrl": "https://github.com/google-deepmind/formal-papers",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 75,
+      "impactScore": 71,
       "confidence": "high",
       "tags": [
         "Google",
@@ -173,7 +200,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n10",
+      "id": "n16",
       "title": "MiniMax携从业者发布FLE基准",
       "category": "研究",
       "summary": "MiniMax携从业者发布FLE基准",
@@ -182,43 +209,9 @@
       "sourceDisplayName": "Minimax",
       "sourceUrl": "https://www.minimax.io/blog/finance-last-exam",
       "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 74,
+      "impactScore": 70,
       "confidence": "medium",
       "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n21",
-      "title": "Claude Code 桌面应用更新，多项新功能上线",
-      "category": "产品",
-      "summary": "Claude Code 桌面应用更新，多项新功能上线",
-      "whyItMatters": "Claude的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/ClaudeDevs/status/2128934718662172914",
-      "publishedAt": "2026-12-05T01:29:12.000Z",
-      "impactScore": 74,
-      "confidence": "high",
-      "tags": [
-        "Claude"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n4",
-      "title": "Antigravity 云端 Agent 新增定时任务与插件",
-      "category": "Agent",
-      "summary": "Antigravity 云端 Agent 新增定时任务与插件",
-      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/_mohansolo/status/2129020812846125450",
-      "publishedAt": "2026-12-06T01:09:51.000Z",
-      "impactScore": 73,
-      "confidence": "high",
-      "tags": [
-        "Agent"
-      ],
       "aiEnhanced": false
     }
   ],
@@ -227,7 +220,7 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 34,
+      "itemCount": 21,
       "note": "日报型来源，已拆解 2 期"
     },
     {
