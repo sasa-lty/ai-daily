@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:10:03.166Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-08：今日信号集中在「产品」「模型」方向，共筛选 12 条；热度最高的是「Vidu AI 团队发布并开源 Vidu S3 模型」。",
+    "keywords": [
+      "开源",
+      "语音",
+      "Mistral"
+    ],
+    "heatIndex": 80,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n4",
+    "n5",
+    "n6"
+  ],
+  "items": [
+    {
+      "id": "n4",
+      "title": "Vidu AI 团队发布并开源 Vidu S3 模型",
+      "category": "模型",
+      "summary": "Vidu AI 团队发布并开源 Vidu S3 模型",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/shengshu-ai/Vidu-S3",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Cohere 发布并开源语音识别模型 Transcribe 2",
+      "category": "模型",
+      "summary": "Cohere 发布并开源语音识别模型 Transcribe 2",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Cohere",
+      "sourceDisplayName": "Cohere",
+      "sourceUrl": "https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 86,
+      "confidence": "high",
+      "tags": [
+        "开源",
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Mistral 发布并开源 Mistral Multimodal Embed",
+      "category": "模型",
+      "summary": "Mistral 发布并开源 Mistral Multimodal Embed",
+      "whyItMatters": "涉及Mistral的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Mistral AI",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 85,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "阿里发布 HappyWan：单次 45 秒、支持 70 个参考",
+      "category": "产品",
+      "summary": "阿里发布 HappyWan：单次 45 秒、支持 70 个参考",
+      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/HappyWanAI/status/2129968179116113926",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n11",
+      "title": "Meta 宣布个人 AI agent Muse 在欧盟 27 国上线",
+      "category": "产品",
+      "summary": "Meta 宣布个人 AI agent Muse 在欧盟 27 国上线",
+      "whyItMatters": "Meta的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/Muse/status/2129940740986098044",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Meta",
+        "Agent"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n22",
+      "title": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文",
+      "category": "Agent",
+      "summary": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/opencode/status/2129650503659483168",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n23",
+      "title": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放",
+      "category": "产品",
+      "summary": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放",
+      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/MiniMax_Code/status/2129555398558634484",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "OpenCode 为 OpenCode Go 推出 Step5 限时优惠",
+      "category": "Agent",
+      "summary": "OpenCode 为 OpenCode Go 推出 Step5 限时优惠",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/opencode/status/2129969714910884194",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
+      "title": "微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比",
+      "category": "研究",
+      "summary": "微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比",
+      "whyItMatters": "该结果指向微软方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Snscratchpad",
+      "sourceDisplayName": "Snscratchpad",
+      "sourceUrl": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
+      "publishedAt": "2026-12-07T00:34:39.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "微软"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Qoder 限时免费开放 MiniMax M4，每日提供免费额度",
+      "category": "产品",
+      "summary": "Qoder 限时免费开放 MiniMax M4，每日提供免费额度",
+      "whyItMatters": "腾讯的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/Q71_NbeTMLBI_svFJQhNwg",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 等公司发起 Interoperable Context 工作组",
+      "category": "产品",
+      "summary": "OpenAI 等公司发起 Interoperable Context 工作组",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Interoperable-context",
+      "sourceDisplayName": "Interoperable-context",
+      "sourceUrl": "https://interoperable-context.org/letter",
+      "publishedAt": "2026-12-08T01:29:51.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n57",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "category": "开源",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "TechCrunch",
+      "sourceDisplayName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "impactScore": 74,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 27,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 930
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
