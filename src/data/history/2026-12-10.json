@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:46:18.031Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-10：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「南北阁实验室发布并开源 Nanbeige4.3-3B」。",
+    "keywords": [
+      "开源",
+      "OpenAI",
+      "Google"
+    ],
+    "heatIndex": 78,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n4",
+    "n27",
+    "n3"
+  ],
+  "items": [
+    {
+      "id": "n4",
+      "title": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "category": "模型",
+      "summary": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n27",
+      "title": "MiniMax 发布 MiniMax Code 技术报告并开源核心代码",
+      "category": "开源",
+      "summary": "MiniMax 发布 MiniMax Code 技术报告并开源核心代码",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+      "publishedAt": "2026-12-09T01:47:04.000Z",
+      "impactScore": 84,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "category": "模型",
+      "summary": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "category": "模型",
+      "summary": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "whyItMatters": "涉及Ideogram的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Ideogram",
+      "sourceDisplayName": "Ideogram",
+      "sourceUrl": "https://ideogram.ai/models/4.6-dev",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
+      "title": "Google 发布 Nano Banana 3：支持图层拆分与透明背景",
+      "category": "安全",
+      "summary": "Google 发布 Nano Banana 3：支持图层拆分与透明背景",
+      "whyItMatters": "该动态划定了Google相关产品的合规边界与潜在限制，影响可用性预期。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedAt": "2026-12-09T01:47:04.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Midjourney 发布 V9 图像模型并更新网站",
+      "category": "模型",
+      "summary": "Midjourney 发布 V9 图像模型并更新网站",
+      "whyItMatters": "涉及Midjourney的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Midjourney",
+      "sourceDisplayName": "Midjourney",
+      "sourceUrl": "https://midjourney.com/updates/version-9",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n26",
+      "title": "OpenAI 推出 dotmail，dot 可获得邮箱地址",
+      "category": "产品",
+      "summary": "OpenAI 推出 dotmail，dot 可获得邮箱地址",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "publishedAt": "2026-12-09T01:47:04.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n33",
+      "title": "蚂蚁百灵发布并开源 Ling-3.2-flash",
+      "category": "模型",
+      "summary": "蚂蚁百灵发布并开源 Ling-3.2-flash",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+      "publishedAt": "2026-12-09T01:47:04.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "Black Forest Labs 发布 FLUX 3.1 Video",
+      "category": "模型",
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Video",
+      "whyItMatters": "涉及综合来源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/bfl_ai/status/2130707248989307321",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n34",
+      "title": "蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0",
+      "category": "模型",
+      "summary": "蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ",
+      "publishedAt": "2026-12-09T01:47:04.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "category": "产品",
+      "summary": "Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "腾讯混元 3D 发布 Hy3D PolyGen 3.0",
+      "category": "模型",
+      "summary": "腾讯混元 3D 发布 Hy3D PolyGen 3.0",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/7OFHe9OYdxh-OrPnpN5d2A",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 48,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 933
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}

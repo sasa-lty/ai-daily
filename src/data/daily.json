@@ -1,26 +1,43 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:52:43.849Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:46:18.031Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-09：今日信号集中在「模型」「开源」方向，共筛选 12 条；热度最高的是「MiniMax 发布 MiniMax Code 技术报告并开源核心代码」。",
+    "verdict": "2026-12-10：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「南北阁实验室发布并开源 Nanbeige4.3-3B」。",
     "keywords": [
       "开源",
-      "Google",
-      "OpenAI"
+      "OpenAI",
+      "Google"
     ],
-    "heatIndex": 79,
+    "heatIndex": 78,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n3",
-    "n1",
-    "n28"
+    "n4",
+    "n27",
+    "n3"
   ],
   "items": [
     {
-      "id": "n3",
+      "id": "n4",
+      "title": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "category": "模型",
+      "summary": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n27",
       "title": "MiniMax 发布 MiniMax Code 技术报告并开源核心代码",
       "category": "开源",
       "summary": "MiniMax 发布 MiniMax Code 技术报告并开源核心代码",
@@ -29,7 +46,7 @@
       "sourceDisplayName": "腾讯",
       "sourceUrl": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
       "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 88,
+      "impactScore": 84,
       "confidence": "high",
       "tags": [
         "开源"
@@ -37,7 +54,39 @@
       "aiEnhanced": false
     },
     {
-      "id": "n1",
+      "id": "n3",
+      "title": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "category": "模型",
+      "summary": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "category": "模型",
+      "summary": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "whyItMatters": "涉及Ideogram的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Ideogram",
+      "sourceDisplayName": "Ideogram",
+      "sourceUrl": "https://ideogram.ai/models/4.6-dev",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
       "title": "Google 发布 Nano Banana 3：支持图层拆分与透明背景",
       "category": "安全",
       "summary": "Google 发布 Nano Banana 3：支持图层拆分与透明背景",
@@ -46,7 +95,7 @@
       "sourceDisplayName": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 83,
+      "impactScore": 79,
       "confidence": "high",
       "tags": [
         "Google"
@@ -54,24 +103,22 @@
       "aiEnhanced": false
     },
     {
-      "id": "n28",
-      "title": "Vidu AI 团队发布并开源 Vidu S3 模型",
+      "id": "n6",
+      "title": "Midjourney 发布 V9 图像模型并更新网站",
       "category": "模型",
-      "summary": "Vidu AI 团队发布并开源 Vidu S3 模型",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "GitHub",
-      "sourceDisplayName": "GitHub",
-      "sourceUrl": "https://github.com/shengshu-ai/Vidu-S3",
-      "publishedAt": "2026-12-08T01:29:51.000Z",
-      "impactScore": 83,
+      "summary": "Midjourney 发布 V9 图像模型并更新网站",
+      "whyItMatters": "涉及Midjourney的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Midjourney",
+      "sourceDisplayName": "Midjourney",
+      "sourceUrl": "https://midjourney.com/updates/version-9",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 78,
       "confidence": "high",
-      "tags": [
-        "开源"
-      ],
+      "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n2",
+      "id": "n26",
       "title": "OpenAI 推出 dotmail，dot 可获得邮箱地址",
       "category": "产品",
       "summary": "OpenAI 推出 dotmail，dot 可获得邮箱地址",
@@ -80,7 +127,7 @@
       "sourceDisplayName": "OpenAI",
       "sourceUrl": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
       "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 82,
+      "impactScore": 78,
       "confidence": "high",
       "tags": [
         "OpenAI"
@@ -88,7 +135,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n9",
+      "id": "n33",
       "title": "蚂蚁百灵发布并开源 Ling-3.2-flash",
       "category": "模型",
       "summary": "蚂蚁百灵发布并开源 Ling-3.2-flash",
@@ -97,7 +144,7 @@
       "sourceDisplayName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
       "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 82,
+      "impactScore": 78,
       "confidence": "high",
       "tags": [
         "开源"
@@ -105,25 +152,22 @@
       "aiEnhanced": false
     },
     {
-      "id": "n29",
-      "title": "Cohere 发布并开源语音识别模型 Transcribe 2",
+      "id": "n7",
+      "title": "Black Forest Labs 发布 FLUX 3.1 Video",
       "category": "模型",
-      "summary": "Cohere 发布并开源语音识别模型 Transcribe 2",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Cohere",
-      "sourceDisplayName": "Cohere",
-      "sourceUrl": "https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
-      "publishedAt": "2026-12-08T01:29:51.000Z",
-      "impactScore": 82,
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Video",
+      "whyItMatters": "涉及综合来源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/bfl_ai/status/2130707248989307321",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 77,
       "confidence": "high",
-      "tags": [
-        "开源",
-        "语音"
-      ],
+      "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n10",
+      "id": "n34",
       "title": "蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0",
       "category": "模型",
       "summary": "蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0",
@@ -132,7 +176,7 @@
       "sourceDisplayName": "腾讯",
       "sourceUrl": "https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ",
       "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 81,
+      "impactScore": 77,
       "confidence": "high",
       "tags": [
         "开源"
@@ -140,87 +184,35 @@
       "aiEnhanced": false
     },
     {
-      "id": "n30",
-      "title": "Mistral 发布并开源 Mistral Multimodal Embed",
-      "category": "模型",
-      "summary": "Mistral 发布并开源 Mistral Multimodal Embed",
-      "whyItMatters": "涉及Mistral的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Mistral AI",
-      "sourceDisplayName": "Mistral AI",
-      "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "publishedAt": "2026-12-08T01:29:51.000Z",
-      "impactScore": 81,
+      "id": "n1",
+      "title": "Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "category": "产品",
+      "summary": "Google 启动 Google AI Ultra 第三方编程工具接入试点",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 76,
       "confidence": "high",
       "tags": [
-        "Mistral",
-        "开源"
+        "Google"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n4",
-      "title": "Command Code 上线匿名模型 Crux-Alpha",
-      "category": "Agent",
-      "summary": "Command Code 上线匿名模型 Crux-Alpha",
-      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/CommandCodeAI/status/2130329522214187352",
-      "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 80,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n12",
-      "title": "上海创智学院发布并开源 Nex N3-266B-Base",
+      "id": "n8",
+      "title": "腾讯混元 3D 发布 Hy3D PolyGen 3.0",
       "category": "模型",
-      "summary": "上海创智学院发布并开源 Nex N3-266B-Base",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "summary": "腾讯混元 3D 发布 Hy3D PolyGen 3.0",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
       "sourceName": "腾讯",
       "sourceDisplayName": "腾讯",
-      "sourceUrl": "https://mp.weixin.qq.com/s/5_cYgk8mKQCDy6bC7ctFSg",
-      "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 80,
+      "sourceUrl": "https://mp.weixin.qq.com/s/7OFHe9OYdxh-OrPnpN5d2A",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 76,
       "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n13",
-      "title": "Weight Space Labs 发布并开源 Theta",
-      "category": "模型",
-      "summary": "Weight Space Labs 发布并开源 Theta",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Weightspacelabs",
-      "sourceDisplayName": "Weightspacelabs",
-      "sourceUrl": "https://weightspacelabs.ai/theta/",
-      "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 80,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n17",
-      "title": "World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重",
-      "category": "研究",
-      "summary": "World Labs 发布 Atlas 技术报告，计划 2027 年初开源权重",
-      "whyItMatters": "该结果指向开源方向的技术走向，通常领先产品化数月，用于判断投入方向。",
-      "sourceName": "Worldlabs",
-      "sourceDisplayName": "Worldlabs",
-      "sourceUrl": "https://worldlabs.ai/blog/atlas-paper",
-      "publishedAt": "2026-12-09T01:47:04.000Z",
-      "impactScore": 80,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
+      "tags": [],
       "aiEnhanced": false
     }
   ],
@@ -229,14 +221,14 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 45,
+      "itemCount": 48,
       "note": "日报型来源，已拆解 2 期"
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "ok": true,
-      "itemCount": 930
+      "itemCount": 933
     },
     {
       "name": "Google DeepMind Blog",
