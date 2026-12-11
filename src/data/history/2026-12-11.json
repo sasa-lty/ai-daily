@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:37:23.653Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-11：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「Muse AI 宣布在中国香港上线」。",
+    "keywords": [
+      "开源",
+      "Google",
+      "Claude"
+    ],
+    "heatIndex": 80,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n2",
+    "n6",
+    "n7"
+  ],
+  "items": [
+    {
+      "id": "n2",
+      "title": "Muse AI 宣布在中国香港上线",
+      "category": "产品",
+      "summary": "Muse AI 宣布在中国香港上线",
+      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/Muse/status/2130847074552103313",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 89,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Black Forest Labs 发布并开源 FLUNG 8B",
+      "category": "模型",
+      "summary": "Black Forest Labs 发布并开源 FLUNG 8B",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Bfl",
+      "sourceDisplayName": "Bfl",
+      "sourceUrl": "https://bfl.ai/research/flung",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 85,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "Zyphra 发布并开源 ZAYA1.5-8B-Diffusion",
+      "category": "模型",
+      "summary": "Zyphra 发布并开源 ZAYA1.5-8B-Diffusion",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Zyphra",
+      "sourceDisplayName": "Zyphra",
+      "sourceUrl": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 84,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Anthropic 宣布 Claude Duet 正式向订阅用户开放",
+      "category": "商业",
+      "summary": "Anthropic 宣布 Claude Duet 正式向订阅用户开放",
+      "whyItMatters": "该交易明确了Claude方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "微信视觉团队发布并开源 WeMM-Embedding-Omni",
+      "category": "模型",
+      "summary": "微信视觉团队发布并开源 WeMM-Embedding-Omni",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/Tencent/WeMM-Embedding",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n28",
+      "title": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "category": "模型",
+      "summary": "南北阁实验室发布并开源 Nanbeige4.3-3B",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Google 推出两款 Gemini 语音转写模型",
+      "category": "模型",
+      "summary": "Google 推出两款 Gemini 语音转写模型",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n18",
+      "title": "Google 推出 Search Live 实时视觉回复，现已在全球上线",
+      "category": "产品",
+      "summary": "Google 推出 Search Live 实时视觉回复，现已在全球上线",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Google DeepMind 发布 AlphaFold Kinome",
+      "category": "模型",
+      "summary": "Google DeepMind 发布 AlphaFold Kinome",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n27",
+      "title": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "category": "模型",
+      "summary": "OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "Meta 发布大脑感知解码器 Brain Perception Decoder",
+      "category": "模型",
+      "summary": "Meta 发布大脑感知解码器 Brain Perception Decoder",
+      "whyItMatters": "涉及Meta的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/facebookresearch/brain-perception-decoder/tree/main",
+      "publishedAt": "2026-12-11T01:47:54.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Meta"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n29",
+      "title": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "category": "模型",
+      "summary": "Ideogram 发布 Ideogram 4.6 Dev 并开放权重",
+      "whyItMatters": "涉及Ideogram的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Ideogram",
+      "sourceDisplayName": "Ideogram",
+      "sourceUrl": "https://ideogram.ai/models/4.6-dev",
+      "publishedAt": "2026-12-10T01:18:18.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 48,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 937
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
