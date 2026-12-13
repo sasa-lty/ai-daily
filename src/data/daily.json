@@ -1,26 +1,43 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T15:00:07.976Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T13:45:16.773Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-12：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「ACE-Music-V1-Flash 发布，代码开源、权重开放下载」。",
+    "verdict": "2026-12-13：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想」。",
     "keywords": [
+      "OpenAI",
       "开源",
-      "Google",
-      "OpenAI"
+      "GPT"
     ],
-    "heatIndex": 79,
+    "heatIndex": 76,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n5",
-    "n6",
-    "n14"
+    "n1",
+    "n12",
+    "n13"
   ],
   "items": [
     {
-      "id": "n5",
+      "id": "n1",
+      "title": "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想",
+      "category": "产品",
+      "summary": "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/openai/math/blob/main/history.md",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n12",
       "title": "ACE-Music-V1-Flash 发布，代码开源、权重开放下载",
       "category": "模型",
       "summary": "ACE-Music-V1-Flash 发布，代码开源、权重开放下载",
@@ -29,7 +46,7 @@
       "sourceDisplayName": "Acemusic",
       "sourceUrl": "https://acemusic.ai/acemusic-v1-flash/",
       "publishedAt": "2026-12-12T01:20:35.000Z",
-      "impactScore": 86,
+      "impactScore": 82,
       "confidence": "high",
       "tags": [
         "开源"
@@ -37,7 +54,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n6",
+      "id": "n13",
       "title": "商汤科技发布并开源 SenseNova-Realita",
       "category": "模型",
       "summary": "商汤科技发布并开源 SenseNova-Realita",
@@ -46,7 +63,7 @@
       "sourceDisplayName": "Sensetime",
       "sourceUrl": "https://nia.sensetime.com/",
       "publishedAt": "2026-12-12T01:20:35.000Z",
-      "impactScore": 85,
+      "impactScore": 81,
       "confidence": "high",
       "tags": [
         "开源"
@@ -54,22 +71,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n14",
-      "title": "Muse AI 宣布在中国香港上线",
-      "category": "产品",
-      "summary": "Muse AI 宣布在中国香港上线",
-      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/Muse/status/2130847074552103313",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 85,
-      "confidence": "medium",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n1",
+      "id": "n8",
       "title": "OpenAI 发布 GPT-6.3 Astra，支持原生音视频理解与持续推理",
       "category": "模型",
       "summary": "OpenAI 发布 GPT-6.3 Astra，支持原生音视频理解与持续推理",
@@ -78,7 +80,42 @@
       "sourceDisplayName": "OpenAI",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "publishedAt": "2026-12-12T01:20:35.000Z",
-      "impactScore": 83,
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "Thinking Machines 开源 Inkling 2 Mini Base",
+      "category": "模型",
+      "summary": "Thinking Machines 开源 Inkling 2 Mini Base",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Thinkingmachines",
+      "sourceDisplayName": "Thinkingmachines",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "publishedAt": "2026-12-12T01:20:35.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "OpenAI：GPT-6.3 Astra 使用增长迅速，一度掉速，已恢复",
+      "category": "Agent",
+      "summary": "OpenAI：GPT-6.3 Astra 使用增长迅速，一度掉速，已恢复",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131869234397696476",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 75,
       "confidence": "high",
       "tags": [
         "OpenAI",
@@ -88,66 +125,33 @@
     },
     {
       "id": "n3",
-      "title": "Thinking Machines 开源 Inkling 2 Mini Base",
-      "category": "模型",
-      "summary": "Thinking Machines 开源 Inkling 2 Mini Base",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Thinkingmachines",
-      "sourceDisplayName": "Thinkingmachines",
-      "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
-      "publishedAt": "2026-12-12T01:20:35.000Z",
-      "impactScore": 81,
+      "title": "OpenAI 工作人员称 GPT-6.3 Astra 可按时间要求调整回答",
+      "category": "Agent",
+      "summary": "OpenAI 工作人员称 GPT-6.3 Astra 可按时间要求调整回答",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131634402371518654",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 74,
       "confidence": "high",
       "tags": [
-        "开源"
+        "OpenAI",
+        "GPT"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n18",
-      "title": "Black Forest Labs 发布并开源 FLUNG 8B",
-      "category": "模型",
-      "summary": "Black Forest Labs 发布并开源 FLUNG 8B",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Bfl",
-      "sourceDisplayName": "Bfl",
-      "sourceUrl": "https://bfl.ai/research/flung",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 81,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n19",
-      "title": "Zyphra 发布并开源 ZAYA1.5-8B-Diffusion",
-      "category": "模型",
-      "summary": "Zyphra 发布并开源 ZAYA1.5-8B-Diffusion",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Zyphra",
-      "sourceDisplayName": "Zyphra",
-      "sourceUrl": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 80,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n13",
-      "title": "Anthropic 宣布 Claude Duet 正式向订阅用户开放",
-      "category": "商业",
-      "summary": "Anthropic 宣布 Claude Duet 正式向订阅用户开放",
-      "whyItMatters": "该交易明确了Claude方向的资金规模与估值锚点，影响对赛道空间的判断。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 79,
+      "id": "n4",
+      "title": "Anthropic 更新 Claude 状态页统计方式",
+      "category": "Agent",
+      "summary": "Anthropic 更新 Claude 状态页统计方式",
+      "whyItMatters": "Claude相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 73,
       "confidence": "high",
       "tags": [
         "Claude",
@@ -156,24 +160,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n20",
-      "title": "微信视觉团队发布并开源 WeMM-Embedding-Omni",
-      "category": "模型",
-      "summary": "微信视觉团队发布并开源 WeMM-Embedding-Omni",
-      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "GitHub",
-      "sourceDisplayName": "GitHub",
-      "sourceUrl": "https://github.com/Tencent/WeMM-Embedding",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 79,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n7",
+      "id": "n14",
       "title": "DeepSeek Harness 预发布版新增聊天模式",
       "category": "Agent",
       "summary": "DeepSeek Harness 预发布版新增聊天模式",
@@ -182,7 +169,7 @@
       "sourceDisplayName": "GitHub",
       "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
       "publishedAt": "2026-12-12T01:20:35.000Z",
-      "impactScore": 77,
+      "impactScore": 73,
       "confidence": "high",
       "tags": [
         "DeepSeek"
@@ -190,38 +177,54 @@
       "aiEnhanced": false
     },
     {
-      "id": "n16",
-      "title": "Google 推出两款 Gemini 语音转写模型",
+      "id": "n5",
+      "title": "网传 Gemini 开放中国大陆实为旧标注，仅限 Workspace 网页版",
       "category": "模型",
-      "summary": "Google 推出两款 Gemini 语音转写模型",
-      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Google DeepMind",
-      "sourceDisplayName": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 76,
+      "summary": "网传 Gemini 开放中国大陆实为旧标注，仅限 Workspace 网页版",
+      "whyItMatters": "涉及Gemini的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://support.google.com/gemini/answer/13575153?hl=en",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 72,
       "confidence": "high",
       "tags": [
-        "Google",
-        "Gemini",
-        "语音"
+        "Gemini"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n30",
-      "title": "Google 推出 Search Live 实时视觉回复，现已在全球上线",
+      "id": "n6",
+      "title": "Google DeepMind 成员称 Neon 下一版本将修复设计差距",
       "category": "产品",
-      "summary": "Google 推出 Search Live 实时视觉回复，现已在全球上线",
+      "summary": "Google DeepMind 成员称 Neon 下一版本将修复设计差距",
       "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "publishedAt": "2026-12-11T01:47:54.000Z",
-      "impactScore": 76,
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/OfficialLoganK/status/2131575212621881850",
+      "publishedAt": "2026-12-13T01:25:36.000Z",
+      "impactScore": 71,
       "confidence": "high",
       "tags": [
-        "Google"
+        "Google",
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "OpenAI Codex 将重置订阅用户使用额度",
+      "category": "商业",
+      "summary": "OpenAI Codex 将重置订阅用户使用额度",
+      "whyItMatters": "该交易明确了OpenAI方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131494304573215049",
+      "publishedAt": "2026-12-12T01:20:35.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
       ],
       "aiEnhanced": false
     }
@@ -231,7 +234,7 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 36,
+      "itemCount": 19,
       "note": "日报型来源，已拆解 2 期"
     },
     {
