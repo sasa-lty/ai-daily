@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T19:46:36.643Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-16：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「深度求索发布并开源 DeepSeek-V4.1-Flash-1214」。",
+    "keywords": [
+      "DeepSeek",
+      "OpenAI",
+      "GPT"
+    ],
+    "heatIndex": 77,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n1",
+    "n3",
+    "n4"
+  ],
+  "items": [
+    {
+      "id": "n1",
+      "title": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "category": "开源",
+      "summary": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "DeepSeek",
+      "sourceDisplayName": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/news/news261214",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 90,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 推出 ChatGPT Mac 版 Skydive",
+      "category": "模型",
+      "summary": "OpenAI 推出 ChatGPT Mac 版 Skydive",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Google 推出 Gemini agent，向 4 国符合条件用户免费推送",
+      "category": "Agent",
+      "summary": "Google 推出 Gemini agent，向 4 国符合条件用户免费推送",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Agent"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "可灵推出视频模型 Kling 4.5 Preview",
+      "category": "模型",
+      "summary": "可灵推出视频模型 Kling 4.5 Preview",
+      "whyItMatters": "涉及Kling的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Kling",
+      "sourceDisplayName": "Kling",
+      "sourceUrl": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "豆包工作上线 Seed 2.2 Preview",
+      "category": "模型",
+      "summary": "豆包工作上线 Seed 2.2 Preview",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/JBQ8yD8bTQDrkfNA78I5Zg",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "category": "模型",
+      "summary": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "whyItMatters": "涉及Sensetime的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Sensetime",
+      "sourceDisplayName": "Sensetime",
+      "sourceUrl": "https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "Fish Audio 发布开放权重语音系统 Realtime1-Mini",
+      "category": "模型",
+      "summary": "Fish Audio 发布开放权重语音系统 Realtime1-Mini",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Fish",
+      "sourceDisplayName": "Fish",
+      "sourceUrl": "https://s.fish.audio/837d8h",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n28",
+      "title": "MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash",
+      "category": "Agent",
+      "summary": "MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash",
+      "whyItMatters": "DeepSeek相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
+      "publishedAt": "2026-12-14T01:14:54.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "OpenAI 正式合并 ChatGPT 的 Chat 和 Work",
+      "category": "模型",
+      "summary": "OpenAI 正式合并 ChatGPT 的 Chat 和 Work",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "腾讯混元发布语音识别模型 Hy ASR 3.0",
+      "category": "模型",
+      "summary": "腾讯混元发布语音识别模型 Hy ASR 3.0",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理",
+      "category": "模型",
+      "summary": "字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理",
+      "whyItMatters": "涉及字节跳动的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "字节跳动",
+      "sourceDisplayName": "字节跳动",
+      "sourceUrl": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n12",
+      "title": "Anthropic 推出 /eval-builder 公开测试版",
+      "category": "Agent",
+      "summary": "Anthropic 推出 /eval-builder 公开测试版",
+      "whyItMatters": "Anthropic相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://code.claude.com/docs/en/eval-builder",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 34,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 939
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}

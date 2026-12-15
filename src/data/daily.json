@@ -1,26 +1,143 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T14:45:13.723Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T19:46:36.643Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-14：今日信号集中在「Agent」「商业」方向，共筛选 12 条；热度最高的是「MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash」。",
+    "verdict": "2026-12-16：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「深度求索发布并开源 DeepSeek-V4.1-Flash-1214」。",
     "keywords": [
+      "DeepSeek",
       "OpenAI",
-      "Anthropic",
       "GPT"
     ],
-    "heatIndex": 73,
+    "heatIndex": 77,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n4",
-    "n11",
-    "n1"
+    "n1",
+    "n3",
+    "n4"
   ],
   "items": [
     {
+      "id": "n1",
+      "title": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "category": "开源",
+      "summary": "深度求索发布并开源 DeepSeek-V4.1-Flash-1214",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "DeepSeek",
+      "sourceDisplayName": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/news/news261214",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 90,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 推出 ChatGPT Mac 版 Skydive",
+      "category": "模型",
+      "summary": "OpenAI 推出 ChatGPT Mac 版 Skydive",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
       "id": "n4",
+      "title": "Google 推出 Gemini agent，向 4 国符合条件用户免费推送",
+      "category": "Agent",
+      "summary": "Google 推出 Gemini agent，向 4 国符合条件用户免费推送",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Agent"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "可灵推出视频模型 Kling 4.5 Preview",
+      "category": "模型",
+      "summary": "可灵推出视频模型 Kling 4.5 Preview",
+      "whyItMatters": "涉及Kling的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Kling",
+      "sourceDisplayName": "Kling",
+      "sourceUrl": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "豆包工作上线 Seed 2.2 Preview",
+      "category": "模型",
+      "summary": "豆包工作上线 Seed 2.2 Preview",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/JBQ8yD8bTQDrkfNA78I5Zg",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "category": "模型",
+      "summary": "商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作",
+      "whyItMatters": "涉及Sensetime的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Sensetime",
+      "sourceDisplayName": "Sensetime",
+      "sourceUrl": "https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "Fish Audio 发布开放权重语音系统 Realtime1-Mini",
+      "category": "模型",
+      "summary": "Fish Audio 发布开放权重语音系统 Realtime1-Mini",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Fish",
+      "sourceDisplayName": "Fish",
+      "sourceUrl": "https://s.fish.audio/837d8h",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n28",
       "title": "MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash",
       "category": "Agent",
       "summary": "MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash",
@@ -29,7 +146,7 @@
       "sourceDisplayName": "腾讯",
       "sourceUrl": "https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw",
       "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 80,
+      "impactScore": 76,
       "confidence": "high",
       "tags": [
         "DeepSeek"
@@ -37,49 +154,15 @@
       "aiEnhanced": false
     },
     {
-      "id": "n11",
-      "title": "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想",
-      "category": "产品",
-      "summary": "OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想",
-      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "GitHub",
-      "sourceDisplayName": "GitHub",
-      "sourceUrl": "https://github.com/openai/math/blob/main/history.md",
-      "publishedAt": "2026-12-13T01:25:36.000Z",
-      "impactScore": 79,
-      "confidence": "high",
-      "tags": [
-        "OpenAI"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n1",
-      "title": "Google Antigravity 被指高强度写盘，反复重写后台日志",
-      "category": "产品",
-      "summary": "Google Antigravity 被指高强度写盘，反复重写后台日志",
-      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 76,
-      "confidence": "high",
-      "tags": [
-        "Google"
-      ],
-      "aiEnhanced": false
-    },
-    {
       "id": "n2",
-      "title": "OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效",
-      "category": "Agent",
-      "summary": "OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效",
-      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/thsottiaux/status/2131981965352116608",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
+      "title": "OpenAI 正式合并 ChatGPT 的 Chat 和 Work",
+      "category": "模型",
+      "summary": "OpenAI 正式合并 ChatGPT 的 Chat 和 Work",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
       "impactScore": 75,
       "confidence": "high",
       "tags": [
@@ -90,140 +173,51 @@
     },
     {
       "id": "n9",
-      "title": "报道称 Anthropic 考虑收购时询问目标公司员工对 AI 安全的看法",
-      "category": "安全",
-      "summary": "报道称 Anthropic 考虑收购时询问目标公司员工对 AI 安全的看法",
-      "whyItMatters": "该动态划定了Anthropic相关产品的合规边界与潜在限制，影响可用性预期。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/theinformation/status/2132113351668818239",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
+      "title": "腾讯混元发布语音识别模型 Hy ASR 3.0",
+      "category": "模型",
+      "summary": "腾讯混元发布语音识别模型 Hy ASR 3.0",
+      "whyItMatters": "涉及语音的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
       "impactScore": 75,
       "confidence": "high",
       "tags": [
-        "Anthropic"
+        "语音"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n3",
-      "title": "Google 员工称 Gemni 4 Neon 很快提供持久模式",
-      "category": "Agent",
-      "summary": "Google 员工称 Gemni 4 Neon 很快提供持久模式",
-      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/OfficialLoganK/status/2131969954228633668",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
+      "id": "n10",
+      "title": "字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理",
+      "category": "模型",
+      "summary": "字节跳动发布 3D 生成模型 Seed3D 3.0，最高支持 8K 纹理",
+      "whyItMatters": "涉及字节跳动的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "字节跳动",
+      "sourceDisplayName": "字节跳动",
+      "sourceUrl": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
       "impactScore": 74,
       "confidence": "high",
-      "tags": [
-        "Google"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n5",
-      "title": "Anthropic 明确跨对话审查，Claude 安卓新版现新检测",
-      "category": "商业",
-      "summary": "Anthropic 明确跨对话审查，Claude 安卓新版现新检测",
-      "whyItMatters": "该交易明确了Claude方向的资金规模与估值锚点，影响对赛道空间的判断。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://www.anthropic.com/legal/privacy",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 72,
-      "confidence": "high",
-      "tags": [
-        "Claude",
-        "Anthropic"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n6",
-      "title": "Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险",
-      "category": "商业",
-      "summary": "Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险",
-      "whyItMatters": "该交易明确了Anthropic方向的资金规模与估值锚点，影响对赛道空间的判断。",
-      "sourceName": "Cbsnews",
-      "sourceDisplayName": "Cbsnews",
-      "sourceUrl": "https://cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 71,
-      "confidence": "high",
-      "tags": [
-        "Anthropic"
-      ],
+      "tags": [],
       "aiEnhanced": false
     },
     {
       "id": "n12",
-      "title": "OpenAI：GPT-6.3 Astra 使用增长迅速，一度掉速，已恢复",
+      "title": "Anthropic 推出 /eval-builder 公开测试版",
       "category": "Agent",
-      "summary": "OpenAI：GPT-6.3 Astra 使用增长迅速，一度掉速，已恢复",
-      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/thsottiaux/status/2131869234397696476",
-      "publishedAt": "2026-12-13T01:25:36.000Z",
-      "impactScore": 71,
+      "summary": "Anthropic 推出 /eval-builder 公开测试版",
+      "whyItMatters": "Anthropic相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://code.claude.com/docs/en/eval-builder",
+      "publishedAt": "2026-12-15T01:47:20.000Z",
+      "impactScore": 73,
       "confidence": "high",
       "tags": [
-        "OpenAI",
-        "GPT"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n7",
-      "title": "密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型",
-      "category": "商业",
-      "summary": "密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型",
-      "whyItMatters": "该交易明确了OpenAI方向的资金规模与估值锚点，影响对赛道空间的判断。",
-      "sourceName": "Cryptography-letter",
-      "sourceDisplayName": "Cryptography-letter",
-      "sourceUrl": "https://cryptography-letter.ai/",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 70,
-      "confidence": "high",
-      "tags": [
-        "OpenAI",
         "Anthropic"
       ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n13",
-      "title": "OpenAI 工作人员称 GPT-6.3 Astra 可按时间要求调整回答",
-      "category": "Agent",
-      "summary": "OpenAI 工作人员称 GPT-6.3 Astra 可按时间要求调整回答",
-      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/thsottiaux/status/2131634402371518654",
-      "publishedAt": "2026-12-13T01:25:36.000Z",
-      "impactScore": 70,
-      "confidence": "high",
-      "tags": [
-        "OpenAI",
-        "GPT"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n8",
-      "title": "报道称美国国家安全官员与 AI 公司讨论前沿 AI 管控方案",
-      "category": "安全",
-      "summary": "报道称美国国家安全官员与 AI 公司讨论前沿 AI 管控方案",
-      "whyItMatters": "该动态划定了Axios相关产品的合规边界与潜在限制，影响可用性预期。",
-      "sourceName": "Axios",
-      "sourceDisplayName": "Axios",
-      "sourceUrl": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "publishedAt": "2026-12-14T01:14:54.000Z",
-      "impactScore": 69,
-      "confidence": "high",
-      "tags": [],
       "aiEnhanced": false
     }
   ],
@@ -232,14 +226,14 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 17,
+      "itemCount": 34,
       "note": "日报型来源，已拆解 2 期"
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "ok": true,
-      "itemCount": 937
+      "itemCount": 939
     },
     {
       "name": "Google DeepMind Blog",
