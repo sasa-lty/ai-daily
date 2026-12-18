@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:25:22.421Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:47:17.902Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-17：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出」。",
+    "verdict": "2026-12-18：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出」。",
     "keywords": [
       "Google",
       "Gemini",
       "Meta"
     ],
-    "heatIndex": 78,
+    "heatIndex": 76,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n4",
-    "n1",
-    "n2"
+    "n28",
+    "n3",
+    "n4"
   ],
   "items": [
     {
-      "id": "n4",
+      "id": "n28",
       "title": "字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出",
       "category": "产品",
       "summary": "字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出",
@@ -29,13 +29,61 @@
       "sourceDisplayName": "腾讯",
       "sourceUrl": "https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg",
       "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 87,
+      "impactScore": 83,
       "confidence": "high",
       "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n1",
+      "id": "n3",
+      "title": "Mistral 联合 NVIDIA 推出 Mistral 5 Flash 与 Nano 预览版权重",
+      "category": "模型",
+      "summary": "Mistral 联合 NVIDIA 推出 Mistral 5 Flash 与 Nano 预览版权重",
+      "whyItMatters": "涉及Mistral的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Mistral AI",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "NVIDIA"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "腾讯发布 Hy Image3.5 正式版，新增视觉指代、透明图与组图生成",
+      "category": "模型",
+      "summary": "腾讯发布 Hy Image3.5 正式版，新增视觉指代、透明图与组图生成",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://hy.tencent.com/research/hy-image35",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "千问 AI 平台上线 HappyWan 4K 与 4K HDR 模式",
+      "category": "模型",
+      "summary": "千问 AI 平台上线 HappyWan 4K 与 4K HDR 模式",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/HR1bdnHNxNe48HyYfoLv9w",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
       "title": "Google 推出网络安全模型 Gemini Titanium",
       "category": "安全",
       "summary": "Google 推出网络安全模型 Gemini Titanium",
@@ -44,7 +92,7 @@
       "sourceDisplayName": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 83,
+      "impactScore": 79,
       "confidence": "high",
       "tags": [
         "Google",
@@ -53,7 +101,25 @@
       "aiEnhanced": false
     },
     {
-      "id": "n2",
+      "id": "n6",
+      "title": "Meta 推出语音模型 Muse Realtime Voice 并开放 API",
+      "category": "模型",
+      "summary": "Meta 推出语音模型 Muse Realtime Voice 并开放 API",
+      "whyItMatters": "涉及Meta的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Meta",
+      "sourceDisplayName": "Meta",
+      "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Meta",
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n26",
       "title": "Google 发布 Gemini Live 1 和 Live Duplex 1",
       "category": "模型",
       "summary": "Google 发布 Gemini Live 1 和 Live Duplex 1",
@@ -62,7 +128,7 @@
       "sourceDisplayName": "Google",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 82,
+      "impactScore": 78,
       "confidence": "high",
       "tags": [
         "Google",
@@ -71,31 +137,16 @@
       "aiEnhanced": false
     },
     {
-      "id": "n5",
-      "title": "字节发布 Seed 与 Coze 2.2 Turbo，Kuka-T 身份公开",
-      "category": "产品",
-      "summary": "字节发布 Seed 与 Coze 2.2 Turbo，Kuka-T 身份公开",
-      "whyItMatters": "Volcengine的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "Volcengine",
-      "sourceDisplayName": "Volcengine",
-      "sourceUrl": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement?cb=20261216",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 79,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n6",
-      "title": "Meta 推出 Muse Image 2 与 Muse Video 2 并开放 API",
-      "category": "产品",
-      "summary": "Meta 推出 Muse Image 2 与 Muse Video 2 并开放 API",
-      "whyItMatters": "Meta的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "Meta",
-      "sourceDisplayName": "Meta",
-      "sourceUrl": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 78,
+      "id": "n7",
+      "title": "Meta 发布音乐分离模型 DeFormer，开放代码和权重供非商用",
+      "category": "模型",
+      "summary": "Meta 发布音乐分离模型 DeFormer，开放代码和权重供非商用",
+      "whyItMatters": "涉及Meta的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/facebookresearch/DeFormer",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 77,
       "confidence": "high",
       "tags": [
         "Meta"
@@ -103,117 +154,73 @@
       "aiEnhanced": false
     },
     {
-      "id": "n7",
-      "title": "字节跳动发布 Doubao Seed World 1.0 Preview，邀测中",
+      "id": "n1",
+      "title": "Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证",
       "category": "模型",
-      "summary": "字节跳动发布 Doubao Seed World 1.0 Preview，邀测中",
-      "whyItMatters": "涉及Volcengine的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Volcengine",
-      "sourceDisplayName": "Volcengine",
-      "sourceUrl": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 77,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n27",
-      "title": "Google 发布 Lyria 4 音乐模型，支持歌曲编辑",
-      "category": "模型",
-      "summary": "Google 发布 Lyria 4 音乐模型，支持歌曲编辑",
-      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "publishedAt": "2026-12-16T02:24:28.000Z",
-      "impactScore": 77,
+      "summary": "Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 76,
       "confidence": "high",
       "tags": [
-        "Google"
+        "Claude",
+        "Anthropic"
       ],
       "aiEnhanced": false
     },
     {
       "id": "n8",
-      "title": "TypeSafe AI 发布 Jev 1.16，改进图像和长上下文处理",
+      "title": "Google DeepMind 发布并开放 EmbeddingGemma for Biomedicine 模型",
       "category": "模型",
-      "summary": "TypeSafe AI 发布 Jev 1.16，改进图像和长上下文处理",
-      "whyItMatters": "涉及综合来源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/typesafeai/status/2133332272858415115",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 76,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n28",
-      "title": "Google 发布决策模型 Gemini Decision 2",
-      "category": "模型",
-      "summary": "Google 发布决策模型 Gemini Decision 2",
+      "summary": "Google DeepMind 发布并开放 EmbeddingGemma for Biomedicine 模型",
       "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
       "sourceName": "Google",
       "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "publishedAt": "2026-12-16T02:24:28.000Z",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
       "impactScore": 76,
       "confidence": "high",
       "tags": [
         "Google",
-        "Gemini"
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Claude 测试电脑端跨应用语音输入和手机端双向翻译",
+      "category": "模型",
+      "summary": "Claude 测试电脑端跨应用语音输入和手机端双向翻译",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "语音"
       ],
       "aiEnhanced": false
     },
     {
       "id": "n9",
-      "title": "Comfy 发布 Comfy Tatami 并开放模型权重",
+      "title": "Physical Intelligence 发布机器人基座模型 π1",
       "category": "模型",
-      "summary": "Comfy 发布 Comfy Tatami 并开放模型权重",
-      "whyItMatters": "涉及Comfy的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Comfy",
-      "sourceDisplayName": "Comfy",
-      "sourceUrl": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 75,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n29",
-      "title": "爱诗科技发布视频生成模型 PixVerse V7",
-      "category": "模型",
-      "summary": "爱诗科技发布视频生成模型 PixVerse V7",
-      "whyItMatters": "涉及视频生成的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Pixverse",
-      "sourceDisplayName": "Pixverse",
-      "sourceUrl": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
-      "publishedAt": "2026-12-16T02:24:28.000Z",
+      "summary": "Physical Intelligence 发布机器人基座模型 π1",
+      "whyItMatters": "涉及机器人的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Pi",
+      "sourceDisplayName": "Pi",
+      "sourceUrl": "https://pi.website/blog/pi1",
+      "publishedAt": "2026-12-18T01:33:54.000Z",
       "impactScore": 75,
       "confidence": "high",
       "tags": [
-        "视频生成"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n3",
-      "title": "Google 更新 Windows 版 Gemini，支持连接本地文件夹",
-      "category": "模型",
-      "summary": "Google 更新 Windows 版 Gemini，支持连接本地文件夹",
-      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/GeminiApp/status/2133248076739661946",
-      "publishedAt": "2026-12-17T01:58:54.000Z",
-      "impactScore": 74,
-      "confidence": "high",
-      "tags": [
-        "Google",
-        "Gemini"
+        "机器人"
       ],
       "aiEnhanced": false
     }
@@ -230,7 +237,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "ok": true,
-      "itemCount": 941
+      "itemCount": 944
     },
     {
       "name": "Google DeepMind Blog",

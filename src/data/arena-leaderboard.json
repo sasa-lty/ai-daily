@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:25:23.781Z",
+  "updatedAt": "2026-12-18T05:47:19.342Z",
   "status": "ok",
   "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "boards": [
@@ -240,232 +240,232 @@
       "config": "agent",
       "dim": "agent",
       "label": "Agent 执行",
-      "publishDate": "2026-12-15",
+      "publishDate": "2026-12-17",
       "models": [
         {
           "name": "Claude Fable 5.2 (Max)",
           "organization": "anthropic",
           "rank": 1,
-          "score": 0.333,
-          "ciLower": 0.299,
-          "ciUpper": 0.366,
-          "voteCount": 528032
-        },
-        {
-          "name": "Claude Opus 5.5 (Max)",
-          "organization": "anthropic",
-          "rank": 2,
-          "score": 0.262,
-          "ciLower": 0.234,
-          "ciUpper": 0.29,
-          "voteCount": 378770
+          "score": 0.345,
+          "ciLower": 0.322,
+          "ciUpper": 0.368,
+          "voteCount": 798109
         },
         {
           "name": "GPT-6.3 Astra (Max)",
           "organization": "openai",
+          "rank": 2,
+          "score": 0.291,
+          "ciLower": 0.265,
+          "ciUpper": 0.316,
+          "voteCount": 410734
+        },
+        {
+          "name": "Claude Opus 5.5 (Max)",
+          "organization": "anthropic",
           "rank": 3,
-          "score": 0.24,
-          "ciLower": 0.194,
-          "ciUpper": 0.287,
-          "voteCount": 202138
+          "score": 0.274,
+          "ciLower": 0.248,
+          "ciUpper": 0.301,
+          "voteCount": 160790
         },
         {
           "name": "Gemini 4 Neon (xHigh)",
           "organization": "google",
           "rank": 4,
-          "score": 0.231,
-          "ciLower": 0.209,
-          "ciUpper": 0.253,
-          "voteCount": 283478
+          "score": 0.24,
+          "ciLower": 0.224,
+          "ciUpper": 0.256,
+          "voteCount": 550295
         },
         {
           "name": "Gemini 4 Carbon (High)",
           "organization": "google",
           "rank": 5,
-          "score": 0.21,
-          "ciLower": 0.201,
+          "score": 0.211,
+          "ciLower": 0.203,
           "ciUpper": 0.219,
-          "voteCount": 1181277
+          "voteCount": 803271
+        },
+        {
+          "name": "GPT-6.3 Astra (Medium)",
+          "organization": "openai",
+          "rank": 6,
+          "score": 0.21,
+          "ciLower": 0.186,
+          "ciUpper": 0.235,
+          "voteCount": 204155
         },
         {
           "name": "Claude Opus 5.5 (High)",
           "organization": "anthropic",
-          "rank": 6,
-          "score": 0.181,
-          "ciLower": 0.166,
-          "ciUpper": 0.196,
-          "voteCount": 810154
+          "rank": 7,
+          "score": 0.18,
+          "ciLower": 0.165,
+          "ciUpper": 0.194,
+          "voteCount": 475678
         },
         {
           "name": "Claude Sonnet 5.5 (Max)",
           "organization": "anthropic",
-          "rank": 7,
-          "score": 0.178,
-          "ciLower": 0.137,
-          "ciUpper": 0.218,
-          "voteCount": 201486
+          "rank": 8,
+          "score": 0.177,
+          "ciLower": 0.14,
+          "ciUpper": 0.214,
+          "voteCount": 83206
         },
         {
           "name": "Claude Fable 5.1 (Max)",
           "organization": "anthropic",
-          "rank": 8,
-          "score": 0.167,
-          "ciLower": 0.136,
-          "ciUpper": 0.199,
-          "voteCount": 203716
+          "rank": 9,
+          "score": 0.163,
+          "ciLower": 0.134,
+          "ciUpper": 0.192,
+          "voteCount": 124158
         },
         {
           "name": "Gemini 4 Hydrogen (xHigh)",
           "organization": "google",
-          "rank": 9,
-          "score": 0.167,
-          "ciLower": 0.15,
-          "ciUpper": 0.183,
-          "voteCount": 368835
+          "rank": 10,
+          "score": 0.162,
+          "ciLower": 0.147,
+          "ciUpper": 0.177,
+          "voteCount": 599017
         },
         {
           "name": "GPT-6 Astra (Max)",
           "organization": "openai",
-          "rank": 10,
-          "score": 0.161,
-          "ciLower": 0.132,
-          "ciUpper": 0.189,
-          "voteCount": 138140
-        },
-        {
-          "name": "GPT-6.1 Terra (Max)",
-          "organization": "openai",
           "rank": 11,
-          "score": 0.137,
-          "ciLower": 0.124,
-          "ciUpper": 0.149,
-          "voteCount": 1348338
-        },
-        {
-          "name": "GPT-6.1 Sol (Max)",
-          "organization": "openai",
-          "rank": 12,
-          "score": 0.134,
-          "ciLower": 0.12,
-          "ciUpper": 0.148,
-          "voteCount": 547706
+          "score": 0.156,
+          "ciLower": 0.128,
+          "ciUpper": 0.184,
+          "voteCount": 129509
         },
         {
           "name": "GPT-6.2 Astra (Max)",
           "organization": "openai",
-          "rank": 13,
-          "score": 0.131,
-          "ciLower": 0.104,
+          "rank": 12,
+          "score": 0.142,
+          "ciLower": 0.124,
           "ciUpper": 0.159,
-          "voteCount": 350342
+          "voteCount": 612155
         },
         {
-          "name": "Gemini 4 Argon (High)",
-          "organization": "google",
+          "name": "GPT-6.1 Terra (Max)",
+          "organization": "openai",
+          "rank": 13,
+          "score": 0.131,
+          "ciLower": 0.12,
+          "ciUpper": 0.141,
+          "voteCount": 1321708
+        },
+        {
+          "name": "GPT-6.1 Sol (Max)",
+          "organization": "openai",
           "rank": 14,
-          "score": 0.128,
-          "ciLower": 0.115,
-          "ciUpper": 0.142,
-          "voteCount": 777841
+          "score": 0.13,
+          "ciLower": 0.117,
+          "ciUpper": 0.144,
+          "voteCount": 471769
         },
         {
           "name": "Claude Sonnet 5.5 (High)",
           "organization": "anthropic",
           "rank": 15,
-          "score": 0.119,
-          "ciLower": 0.09,
-          "ciUpper": 0.147,
-          "voteCount": 268386
+          "score": 0.126,
+          "ciLower": 0.099,
+          "ciUpper": 0.153,
+          "voteCount": 140065
         },
         {
-          "name": "Muse Wonder Full (Max)",
-          "organization": "meta",
+          "name": "Gemini 4 Argon (High)",
+          "organization": "google",
           "rank": 16,
-          "score": 0.098,
-          "ciLower": 0.086,
-          "ciUpper": 0.11,
-          "voteCount": 720516
-        },
-        {
-          "name": "GPT-6.1 Sol (Medium)",
-          "organization": "openai",
-          "rank": 17,
-          "score": 0.097,
-          "ciLower": 0.085,
-          "ciUpper": 0.109,
-          "voteCount": 668780
-        },
-        {
-          "name": "Claude Opus 5 (Max)",
-          "organization": "anthropic",
-          "rank": 18,
-          "score": 0.097,
-          "ciLower": 0.076,
-          "ciUpper": 0.118,
-          "voteCount": 363247
-        },
-        {
-          "name": "GPT-6 Sol (Max)",
-          "organization": "openai",
-          "rank": 19,
-          "score": 0.085,
-          "ciLower": 0.063,
-          "ciUpper": 0.107,
-          "voteCount": 352971
-        },
-        {
-          "name": "MiniMax-M4",
-          "organization": "minimax",
-          "rank": 20,
-          "score": 0.083,
-          "ciLower": 0.055,
-          "ciUpper": 0.112,
-          "voteCount": 532844
+          "score": 0.125,
+          "ciLower": 0.114,
+          "ciUpper": 0.136,
+          "voteCount": 417425
         },
         {
           "name": "GPT-6.2 Sol (Max)",
           "organization": "openai",
-          "rank": 21,
-          "score": 0.077,
-          "ciLower": 0.038,
+          "rank": 17,
+          "score": 0.114,
+          "ciLower": 0.096,
+          "ciUpper": 0.133,
+          "voteCount": 650037
+        },
+        {
+          "name": "MiniMax-M4",
+          "organization": "minimax",
+          "rank": 18,
+          "score": 0.107,
+          "ciLower": 0.091,
+          "ciUpper": 0.124,
+          "voteCount": 844165
+        },
+        {
+          "name": "GPT-6.1 Sol (Medium)",
+          "organization": "openai",
+          "rank": 19,
+          "score": 0.103,
+          "ciLower": 0.092,
           "ciUpper": 0.115,
-          "voteCount": 344923
+          "voteCount": 605254
+        },
+        {
+          "name": "Claude Opus 5 (Max)",
+          "organization": "anthropic",
+          "rank": 20,
+          "score": 0.096,
+          "ciLower": 0.075,
+          "ciUpper": 0.118,
+          "voteCount": 182471
         },
         {
           "name": "Claude Fable 5 (High)",
           "organization": "anthropic",
-          "rank": 22,
-          "score": 0.073,
-          "ciLower": 0.057,
-          "ciUpper": 0.09,
-          "voteCount": 303897
+          "rank": 21,
+          "score": 0.075,
+          "ciLower": 0.058,
+          "ciUpper": 0.093,
+          "voteCount": 223495
         },
         {
-          "name": "Hy4",
-          "organization": "tencent",
-          "rank": 23,
-          "score": 0.058,
-          "ciLower": 0.047,
-          "ciUpper": 0.07,
-          "voteCount": 854492
+          "name": "GPT-6 Sol (Max)",
+          "organization": "openai",
+          "rank": 22,
+          "score": 0.075,
+          "ciLower": 0.053,
+          "ciUpper": 0.096,
+          "voteCount": 217926
         },
         {
           "name": "Qwen4-Max (xHigh)",
           "organization": "alibaba",
+          "rank": 23,
+          "score": 0.063,
+          "ciLower": 0.048,
+          "ciUpper": 0.078,
+          "voteCount": 101541
+        },
+        {
+          "name": "GPT-6.1 Terra (Medium)",
+          "organization": "openai",
           "rank": 24,
-          "score": 0.056,
-          "ciLower": 0.039,
-          "ciUpper": 0.074,
-          "voteCount": 314902
+          "score": 0.061,
+          "ciLower": 0.056,
+          "ciUpper": 0.066,
+          "voteCount": 2560219
         },
         {
           "name": "Kimi K3.1 Pro (Max)",
           "organization": "moonshot",
           "rank": 25,
-          "score": 0.055,
+          "score": 0.053,
           "ciLower": 0.041,
-          "ciUpper": 0.069,
-          "voteCount": 616394
+          "ciUpper": 0.065,
+          "voteCount": 259395
         }
       ]
     },
