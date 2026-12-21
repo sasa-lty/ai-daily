@@ -1,26 +1,43 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:31:18.305Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:05:46.672Z",
   "status": "rule",
   "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
   "overview": {
-    "verdict": "2026-12-20：今日信号集中在「模型」「产品」方向，共筛选 12 条；热度最高的是「Prime Intellect 发布并开源 INTELLECT-4 模型」。",
+    "verdict": "2026-12-21：今日信号集中在「研究」「Agent」方向，共筛选 12 条；热度最高的是「OpenAI 的 Thariq 宣布 Codex 上线 streamer mode」。",
     "keywords": [
       "OpenAI",
-      "开源",
-      "Claude"
+      "Anthropic",
+      "开源"
     ],
-    "heatIndex": 79,
+    "heatIndex": 76,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n3",
-    "n19",
-    "n1"
+    "n4",
+    "n15",
+    "n13"
   ],
   "items": [
     {
-      "id": "n3",
+      "id": "n4",
+      "title": "OpenAI 的 Thariq 宣布 Codex 上线 streamer mode",
+      "category": "Agent",
+      "summary": "OpenAI 的 Thariq 宣布 Codex 上线 streamer mode",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/trq212/status/2134383291226787907",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n15",
       "title": "Prime Intellect 发布并开源 INTELLECT-4 模型",
       "category": "模型",
       "summary": "Prime Intellect 发布并开源 INTELLECT-4 模型",
@@ -29,7 +46,7 @@
       "sourceDisplayName": "Hugging Face",
       "sourceUrl": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
       "publishedAt": "2026-12-20T01:24:39.000Z",
-      "impactScore": 88,
+      "impactScore": 84,
       "confidence": "high",
       "tags": [
         "开源"
@@ -37,22 +54,7 @@
       "aiEnhanced": false
     },
     {
-      "id": "n19",
-      "title": "Stencil 宣布被 fal 收购，上线 omp pass",
-      "category": "Agent",
-      "summary": "Stencil 宣布被 fal 收购，上线 omp pass",
-      "whyItMatters": "Omp相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
-      "sourceName": "Omp",
-      "sourceDisplayName": "Omp",
-      "sourceUrl": "https://pass.omp.sh/",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 84,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n1",
+      "id": "n13",
       "title": "Anthropic 宣布扩大 Claude 的 AI 研究保护措施",
       "category": "研究",
       "summary": "Anthropic 宣布扩大 Claude 的 AI 研究保护措施",
@@ -61,7 +63,7 @@
       "sourceDisplayName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedAt": "2026-12-20T01:24:39.000Z",
-      "impactScore": 83,
+      "impactScore": 79,
       "confidence": "high",
       "tags": [
         "Claude",
@@ -70,64 +72,33 @@
       "aiEnhanced": false
     },
     {
-      "id": "n15",
-      "title": "General Reasoning 发布 Relic-Y2K 模型并开放权重，推出 ChatY2K",
-      "category": "模型",
-      "summary": "General Reasoning 发布 Relic-Y2K 模型并开放权重，推出 ChatY2K",
-      "whyItMatters": "涉及综合来源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/GenReasoning/status/2133585368536465850",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 81,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n10",
-      "title": "Google 正式发布 Gemini Helium：输出更省，编码最快提速 2 倍",
-      "category": "模型",
-      "summary": "Google 正式发布 Gemini Helium：输出更省，编码最快提速 2 倍",
-      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 79,
+      "id": "n1",
+      "title": "OpenAI 披露 EIM1 智能体团队异常行为",
+      "category": "Agent",
+      "summary": "OpenAI 披露 EIM1 智能体团队异常行为",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 76,
       "confidence": "high",
       "tags": [
-        "Google",
-        "Gemini"
+        "OpenAI"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n6",
-      "title": "Higgsfield AI 上线 Anime Studio",
-      "category": "产品",
-      "summary": "Higgsfield AI 上线 Anime Studio",
-      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/higgsfield/status/2134288526623588441",
-      "publishedAt": "2026-12-20T01:24:39.000Z",
-      "impactScore": 78,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n11",
-      "title": "OpenAI 发布 GPT-Live-1.2：支持全双工实时视频与 API 新特性",
+      "id": "n2",
+      "title": "OpenAI Codex 被指将模型静默路由至 gpt-5.6-luna",
       "category": "模型",
-      "summary": "OpenAI 发布 GPT-Live-1.2：支持全双工实时视频与 API 新特性",
+      "summary": "OpenAI Codex 被指将模型静默路由至 gpt-5.6-luna",
       "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
       "sourceName": "OpenAI",
       "sourceDisplayName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 78,
+      "sourceUrl": "https://community.openai.com/t/pro-100-cannot-use-gpt-6-3-astra-in-codex-silently-routed-to-gpt-5-6-luna-support-ai-blocks-human-refund-escalation-case-23503965/1440521",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 75,
       "confidence": "high",
       "tags": [
         "OpenAI",
@@ -136,56 +107,89 @@
       "aiEnhanced": false
     },
     {
-      "id": "n12",
-      "title": "Skydive 上线 Windows 并向 Plus 等部分订阅用户限免开放",
+      "id": "n3",
+      "title": "Google Antigravity 开放 Remote Agents",
+      "category": "Agent",
+      "summary": "Google Antigravity 开放 Remote Agents",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Antigravity",
+      "sourceDisplayName": "Antigravity",
+      "sourceUrl": "https://antigravity.google/docs/remote-agents/",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Agent"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "The Shop 发布 MITNC-1.0 自定义许可证",
       "category": "商业",
-      "summary": "Skydive 上线 Windows 并向 Plus 等部分订阅用户限免开放",
-      "whyItMatters": "该交易明确了综合来源方向的资金规模与估值锚点，影响对赛道空间的判断。",
-      "sourceName": "综合来源",
-      "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/ChatGPT/status/2134029835479499198",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 77,
+      "summary": "The Shop 发布 MITNC-1.0 自定义许可证",
+      "whyItMatters": "该交易明确了GitHub方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 74,
       "confidence": "high",
       "tags": [],
       "aiEnhanced": false
     },
     {
-      "id": "n13",
-      "title": "Meta 发布并开放 Muse Glimmer 1.5 模型权重",
-      "category": "模型",
-      "summary": "Meta 发布并开放 Muse Glimmer 1.5 模型权重",
-      "whyItMatters": "涉及Meta的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
-      "sourceName": "Meta",
-      "sourceDisplayName": "Meta",
-      "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 76,
-      "confidence": "high",
-      "tags": [
-        "Meta"
-      ],
-      "aiEnhanced": false
-    },
-    {
-      "id": "n31",
-      "title": "马斯克：Grok 4.8 计划下周发布，4.9 约三到四周后推出",
-      "category": "模型",
-      "summary": "马斯克：Grok 4.8 计划下周发布，4.9 约三到四周后推出",
-      "whyItMatters": "涉及Grok的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "id": "n18",
+      "title": "Higgsfield AI 上线 Anime Studio",
+      "category": "产品",
+      "summary": "Higgsfield AI 上线 Anime Studio",
+      "whyItMatters": "综合来源的功能变化直接影响现有使用流程与替代方案评估。",
       "sourceName": "综合来源",
       "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/elonmusk/status/2133743338071212488",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 76,
+      "sourceUrl": "https://x.com/higgsfield/status/2134288526623588441",
+      "publishedAt": "2026-12-20T01:24:39.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "DeepSeek 更新 3FS 并公开部分生产数据",
+      "category": "研究",
+      "summary": "DeepSeek 更新 3FS 并公开部分生产数据",
+      "whyItMatters": "该结果指向DeepSeek方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/deepseek-ai/3FS/tree/vnext",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 72,
       "confidence": "high",
       "tags": [
-        "Grok"
+        "DeepSeek"
       ],
       "aiEnhanced": false
     },
     {
-      "id": "n2",
+      "id": "n6",
+      "title": "Anthropic 建议启动 7 项安全工程，应对 AI 加速攻击",
+      "category": "研究",
+      "summary": "Anthropic 建议启动 7 项安全工程，应对 AI 加速攻击",
+      "whyItMatters": "该结果指向Anthropic方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n14",
       "title": "OpenAI 重置了用户使用额度",
       "category": "产品",
       "summary": "OpenAI 重置了用户使用额度",
@@ -194,7 +198,7 @@
       "sourceDisplayName": "综合来源",
       "sourceUrl": "https://x.com/thsottiaux/status/2134413765903069224",
       "publishedAt": "2026-12-20T01:24:39.000Z",
-      "impactScore": 75,
+      "impactScore": 71,
       "confidence": "medium",
       "tags": [
         "OpenAI"
@@ -202,21 +206,18 @@
       "aiEnhanced": false
     },
     {
-      "id": "n14",
-      "title": "PixVerse 推出视频生成模型 V7，探索连接 DeepSeek Harness",
-      "category": "模型",
-      "summary": "PixVerse 推出视频生成模型 V7，探索连接 DeepSeek Harness",
-      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "id": "n7",
+      "title": "Microsoft CEO Satya Nadella 呼吁 AI 防御",
+      "category": "研究",
+      "summary": "Microsoft CEO Satya Nadella 呼吁 AI 防御",
+      "whyItMatters": "该结果指向综合来源方向的技术走向，通常领先产品化数月，用于判断投入方向。",
       "sourceName": "综合来源",
       "sourceDisplayName": "综合来源",
-      "sourceUrl": "https://x.com/PixVerse/status/2133914126258995582",
-      "publishedAt": "2026-12-19T01:52:12.000Z",
-      "impactScore": 75,
+      "sourceUrl": "https://x.com/satyanadella/article/2134674194805731805",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 70,
       "confidence": "high",
-      "tags": [
-        "DeepSeek",
-        "视频生成"
-      ],
+      "tags": [],
       "aiEnhanced": false
     }
   ],
@@ -225,7 +226,7 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 33,
+      "itemCount": 21,
       "note": "日报型来源，已拆解 2 期"
     },
     {
