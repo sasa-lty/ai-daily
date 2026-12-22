@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:57:17.782Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-22：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6」。",
+    "keywords": [
+      "OpenAI",
+      "Claude",
+      "Anthropic"
+    ],
+    "heatIndex": 77,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n1",
+    "n26",
+    "n2"
+  ],
+  "items": [
+    {
+      "id": "n1",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "category": "模型",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n26",
+      "title": "OpenAI 的 Thariq 宣布 Codex 上线 streamer mode",
+      "category": "Agent",
+      "summary": "OpenAI 的 Thariq 宣布 Codex 上线 streamer mode",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/trq212/status/2134383291226787907",
+      "publishedAt": "2026-12-21T01:34:18.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada",
+      "category": "模型",
+      "summary": "OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/voyager/",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 推出网络安全模型 GPT-6.2 Cyber",
+      "category": "安全",
+      "summary": "OpenAI 推出网络安全模型 GPT-6.2 Cyber",
+      "whyItMatters": "该动态划定了OpenAI相关产品的合规边界与潜在限制，影响可用性预期。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Google 推出 Google Antigravity 原生移动应用",
+      "category": "产品",
+      "summary": "Google 推出 Google Antigravity 原生移动应用",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "报道称 DeepSeek 网页和 App 端将首次推出按量计费",
+      "category": "模型",
+      "summary": "报道称 DeepSeek 网页和 App 端将首次推出按量计费",
+      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/NGSsqwZoQQSNb6f21ZVYuQ",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "Claude 推出节日用量活动，符合条件用户自动获最高 2 倍用量",
+      "category": "模型",
+      "summary": "Claude 推出节日用量活动，符合条件用户自动获最高 2 倍用量",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://support.claude.com/en/articles/19096155",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "Claude"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "Mistral 发布 Voxtral 3.1 转录与语音模型并公开预览",
+      "category": "模型",
+      "summary": "Mistral 发布 Voxtral 3.1 转录与语音模型并公开预览",
+      "whyItMatters": "涉及Mistral的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Mistral AI",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "语音"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n66",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "category": "商业",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open sour…",
+      "whyItMatters": "该交易明确了Agent方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "TechCrunch",
+      "sourceDisplayName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "impactScore": 74,
+      "confidence": "medium",
+      "tags": [
+        "Agent",
+        "Coding"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Anthropic 完成 AI 自我改进限速试点：Model 8 试行 14 天等待期",
+      "category": "产品",
+      "summary": "Anthropic 完成 AI 自我改进限速试点：Model 8 试行 14 天等待期",
+      "whyItMatters": "Anthropic的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n11",
+      "title": "Jina AI 发布 jina-embeddings-v5.1-omni",
+      "category": "模型",
+      "summary": "Jina AI 发布 jina-embeddings-v5.1-omni",
+      "whyItMatters": "涉及Jina的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Jina",
+      "sourceDisplayName": "Jina",
+      "sourceUrl": "https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n14",
+      "title": "OpenAI 推出密码学可信访问试点 Daybreak for Cryptography",
+      "category": "Agent",
+      "summary": "OpenAI 推出密码学可信访问试点 Daybreak for Cryptography",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/fouadmatin/status/2135116661737111860",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 34,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
