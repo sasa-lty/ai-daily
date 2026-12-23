@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:25:18.018Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-23：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「Zyphra 发布并开源音频语言模型 ZONOS3-Small」。",
+    "keywords": [
+      "OpenAI",
+      "开源",
+      "Claude"
+    ],
+    "heatIndex": 78,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n6",
+    "n1",
+    "n2"
+  ],
+  "items": [
+    {
+      "id": "n6",
+      "title": "Zyphra 发布并开源音频语言模型 ZONOS3-Small",
+      "category": "模型",
+      "summary": "Zyphra 发布并开源音频语言模型 ZONOS3-Small",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Zyphra",
+      "sourceDisplayName": "Zyphra",
+      "sourceUrl": "https://www.zyphra.com/our-work/zonos3-small",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 85,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Kimi 发布首款 Flash 模型 Kimi K3.2 Flash",
+      "category": "模型",
+      "summary": "Kimi 发布首款 Flash 模型 Kimi K3.2 Flash",
+      "whyItMatters": "涉及Kimi的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Kimi",
+      "sourceDisplayName": "Kimi",
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "Kimi"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Claude 推出保存网站登录信息功能，默认需 passkey 批准",
+      "category": "模型",
+      "summary": "Claude 推出保存网站登录信息功能，默认需 passkey 批准",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "Claude"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "Earendil 发布开源 agent 平台 Pi Roam 公开 alpha 版",
+      "category": "Agent",
+      "summary": "Earendil 发布开源 agent 平台 Pi Roam 公开 alpha 版",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Earendil",
+      "sourceDisplayName": "Earendil",
+      "sourceUrl": "https://docs.earendil.com/pi/latest/roam",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
+      "category": "产品",
+      "summary": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "腾讯混元发布世界模型 Hy World 3，支持生成可编辑 3D 世界",
+      "category": "模型",
+      "summary": "腾讯混元发布世界模型 Hy World 3，支持生成可编辑 3D 世界",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://3d-models.hunyuan.tencent.com/world/",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n25",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "category": "模型",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n26",
+      "title": "OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada",
+      "category": "模型",
+      "summary": "OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada",
+      "whyItMatters": "涉及OpenAI的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/zh-Hans-CN/index/voyager/",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n27",
+      "title": "OpenAI 推出网络安全模型 GPT-6.2 Cyber",
+      "category": "安全",
+      "summary": "OpenAI 推出网络安全模型 GPT-6.2 Cyber",
+      "whyItMatters": "该动态划定了OpenAI相关产品的合规边界与潜在限制，影响可用性预期。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "Mistral Vibe 推出 Max 订阅方案，月费 74.99 美元",
+      "category": "Agent",
+      "summary": "Mistral Vibe 推出 Max 订阅方案，月费 74.99 美元",
+      "whyItMatters": "Mistral相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Mistral AI",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/pricing/",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Mistral"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n29",
+      "title": "Google 推出 Google Antigravity 原生移动应用",
+      "category": "产品",
+      "summary": "Google 推出 Google Antigravity 原生移动应用",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n30",
+      "title": "报道称 DeepSeek 网页和 App 端将首次推出按量计费",
+      "category": "模型",
+      "summary": "报道称 DeepSeek 网页和 App 端将首次推出按量计费",
+      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/NGSsqwZoQQSNb6f21ZVYuQ",
+      "publishedAt": "2026-12-22T02:11:37.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 46,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
