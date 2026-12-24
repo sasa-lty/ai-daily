@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:35:32.829Z",
+  "status": "ai",
+  "statusNote": "摘要与总评已由 AI 改写。",
+  "overview": {
+    "verdict": "模型层信号最密集：智谱 GLM-5.4 换架构开源，Google 推网络安全专用模型，OpenAI 加码 3D 动画与声音生成。",
+    "keywords": [
+      "开源",
+      "OpenAI",
+      "GPT"
+    ],
+    "heatIndex": 78,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n5",
+    "n4",
+    "n2"
+  ],
+  "items": [
+    {
+      "id": "n19",
+      "title": "Exa 推出开源支持计划，提供现金与 API 额度",
+      "category": "Agent",
+      "summary": "Exa 宣布推出开源支持计划 Exa for Open Source，面向开源项目提供现金资助与 API 额度两类支持。具体申请条件、额度规模与审核方式以官方博客说明为准。",
+      "whyItMatters": "开源维护者可直接用补贴抵扣检索与搜索 API 费用，降低给项目接入 Exa 检索能力的前期成本。",
+      "sourceName": "Exa",
+      "sourceDisplayName": "Exa",
+      "sourceUrl": "https://exa.ai/blog/exa-for-open-source",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "计划名称 Exa for Open Source",
+        "支持形式为现金与 API 额度"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n2",
+      "title": "OpenAI 发布专题页，详解人机协作生成可编辑 3D 动画",
+      "category": "模型",
+      "summary": "OpenAI 上线官方专题页 Animating Worlds，详解人类与 GPT-Ada 协作生成可编辑 3D 动画的流程。页面展示的是模型在动画制作环节的协作方式，未披露开放范围与计价信息。",
+      "whyItMatters": "动画与游戏团队可据此判断 3D 资产生成能否进生产管线，减少手工关键帧与绑定环节的人力投入。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/animating-worlds/",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "专题页名为 Animating Worlds",
+        "涉及模型为 GPT-Ada",
+        "产出可编辑的 3D 动画"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n30",
+      "title": "Zyphra 开源音频语言模型 ZONOS3-Small",
+      "category": "模型",
+      "summary": "Zyphra 发布并开源音频语言模型 ZONOS3-Small，权重与介绍已上线官网。该模型归入 ZONOS3 系列的 Small 档，面向音频语言任务；公告未给出参数规模与评测数据。",
+      "whyItMatters": "自托管音频模型多一个可选项，语音交互产品可评估用开源权重替代闭源音频 API 的成本与合规代价。",
+      "sourceName": "Zyphra",
+      "sourceDisplayName": "Zyphra",
+      "sourceUrl": "https://www.zyphra.com/our-work/zonos3-small",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "模型名 ZONOS3-Small",
+        "由 Zyphra 发布并开源",
+        "定位 Small 档音频语言模型"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n4",
+      "title": "Google 推出网络防御模型 Gemini Helium for cyber，限获批账号",
+      "category": "模型",
+      "summary": "Google 在官方博客发布网络防御专用模型 Gemini Helium for cyber，目前仅向获批账号开放。该模型面向网络安全防御场景，与通用 Gemini 分开，官方未公布定价与全面开放时间。",
+      "whyItMatters": "安全团队需走账号审批才能评估该模型，短期更可能用于告警分析与攻防演练试点，而非全员铺开。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "模型定位为网络防御",
+        "名称 Gemini Helium for cyber",
+        "访问权限仅限获批账号"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n21",
+      "title": "Anthropic 与数学家 David Jordan 合作发布并开源量子拓扑数学库",
+      "category": "研究",
+      "summary": "Anthropic 与数学家 David Jordan 联合发布并开源一套用于量子拓扑的数学工具库，项目介绍见 Anthropic 研究页面。公告将其定位为面向该数学分支的基础工具建设，未披露具体模块清单。",
+      "whyItMatters": "数学与理论物理研究者可复用这套开源工具，省去重复实现拓扑计算代码的工作量；对 AI 工程侧影响有限。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Anthropic",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Anthropic 与 David Jordan 联合发布",
+        "项目已开源",
+        "方向为量子拓扑数学工具"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n5",
+      "title": "智谱正式开源 GLM-5.4 大模型，采用 Loop Transformer 架构",
+      "category": "模型",
+      "summary": "智谱在 Hugging Face 正式开源 GLM-5.4 大模型，模型卡显示其采用 Loop Transformer 架构。这是 GLM 系列的新一代开源权重发布，开发者可直接下载；本次页面未列出参数规模与完整评测。",
+      "whyItMatters": "Loop Transformer 从论文走向公开权重，团队可自行微调，并对比循环式架构在长程任务上的实际表现。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "智谱",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "智谱开源 GLM-5.4",
+        "架构为 Loop Transformer",
+        "托管于 Hugging Face 的 zai-org"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n25",
+      "title": "Kimi 发布首款 Flash 模型 Kimi K3.2 Flash",
+      "category": "模型",
+      "summary": "Kimi 在官网博客发布 Kimi K3.2 Flash，为其首个 Flash 系列模型。命名上延续 K3.2 主线，主打更快的响应档位；官方公告未在此次信息中给出速度倍数、价格与基准成绩。",
+      "whyItMatters": "延迟敏感场景多了一个快档候选，接入方需实测长上下文与工具调用稳定性，再决定是否替换现有模型。",
+      "sourceName": "Kimi",
+      "sourceDisplayName": "Kimi",
+      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Kimi"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Kimi 首款 Flash 模型",
+        "型号为 Kimi K3.2 Flash",
+        "发布于 Kimi 官网博客"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n26",
+      "title": "Claude 推出保存网站登录信息功能，默认需 passkey 批准",
+      "category": "模型",
+      "summary": "Claude 更新浏览器任务能力，新增保存网站登录信息功能，供其在执行浏览器任务时复用。默认情况下调用已保存凭据需 passkey 批准，以降低自动操作带来的账号风险，变更记录见官方 changelog。",
+      "whyItMatters": "让 agent 代跑登录流程时企业需先定授权策略，安全管理员要明确是否允许保存站点凭据及审批方式。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Claude"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "面向浏览器任务保存登录信息",
+        "默认需 passkey 批准",
+        "变更记于 Claude changelog"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n33",
+      "title": "Earendil 发布开源 agent 平台 Pi Roam 公开 alpha 版",
+      "category": "Agent",
+      "summary": "Earendil 通过官方文档发布开源 agent 平台 Pi Roam 的公开 alpha 版本，代码与使用说明已向开发者开放。当前处于早期测试阶段，文档未在此次信息中说明支持的模型范围与稳定性承诺。",
+      "whyItMatters": "想自建 agent 运行环境的团队多一个开源基座可选，alpha 阶段更适合内部试验而非生产部署。",
+      "sourceName": "Earendil",
+      "sourceDisplayName": "Earendil",
+      "sourceUrl": "https://docs.earendil.com/pi/latest/roam",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Pi Roam 为开源 agent 平台",
+        "当前版本为公开 alpha",
+        "发布方为 Earendil"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n7",
+      "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体",
+      "category": "模型",
+      "summary": "面壁智能在 GitHub OpenBMB 仓库发布 MiniCPM-o 5.5，定位全模态智能体。其英文文档显示该版本延续小尺寸多模态路线，面向端侧与本地部署，未列出参数量与榜单成绩细节。",
+      "whyItMatters": "端侧多模态落地团队可据此评估本地智能体的语音与视觉能力，减少对云端多模态接口的调用依赖。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "面壁智能",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "名称为 MiniCPM-o 5.5",
+        "定位全模态智能体",
+        "托管于 OpenBMB/MiniCPM-o 仓库"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n27",
+      "title": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
+      "category": "产品",
+      "summary": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "publishedAt": "2026-12-23T01:52:40.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力，接入专用模型",
+      "category": "模型",
+      "summary": "OpenAI 帮助中心说明，ChatGPT 与 Codex 的声音生成能力已升级并接入专用模型，用于生成音效类内容。此次把声音生成从通用对话能力中单列，文档未给出可用地区与配额细节。",
+      "whyItMatters": "开发者做界面音效或原型音轨时可直接在 ChatGPT、Codex 内生成，省去外接第三方音效库与素材授权流程。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "覆盖 ChatGPT 与 Codex",
+        "声音生成接入专用模型",
+        "说明见 OpenAI 帮助中心"
+      ],
+      "confidenceReason": "官方发布"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 48,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
