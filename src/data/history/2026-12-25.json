@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:49:13.191Z",
+  "status": "ai",
+  "statusNote": "摘要与总评已由 AI 改写。",
+  "overview": {
+    "verdict": "开源大模型与垂直专用模型同日推进，Agent 行为审计和内部模型披露正成为新的信息焦点。",
+    "keywords": [
+      "开源",
+      "Google",
+      "Gemini"
+    ],
+    "heatIndex": 78,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n21",
+    "n3",
+    "n20"
+  ],
+  "items": [
+    {
+      "id": "n2",
+      "title": "腾讯发布并开源多模态模型 Hy4.1 flash",
+      "category": "开源",
+      "summary": "腾讯发布并开源多模态模型 Hy4.1 flash，相关更新记录出现在混元官方模型更新日志页面。输入未披露参数规模、开源协议与评测结果，开发者需查看日志了解具体能力范围。",
+      "whyItMatters": "需要自部署多模态能力的开发者多了一个开源选项，但选型前仍需确认原始日志中未给出的参数规模与许可证条件。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯混元",
+      "sourceUrl": "https://hunyuan.tencent.com/model/hy-model/update-log",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 89,
+      "confidence": "high",
+      "tags": [
+        "多模态",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "腾讯发布并开源多模态模型 Hy4.1 flash",
+        "更新记录发布于混元官方更新日志"
+      ],
+      "confidenceReason": "官方发布，信息仅限标题级"
+    },
+    {
+      "id": "n1",
+      "title": "Google Antigravity 重置 Gemini 配额，周度刷新节点不变",
+      "category": "模型",
+      "summary": "有渠道称 Google Antigravity 已重置 Gemini 配额，但每周刷新的时间节点保持不变。信息来自个人社交账号，Google 未同步发布说明，开发者需自行核对账户剩余额度。",
+      "whyItMatters": "依赖 Antigravity 调用 Gemini 的开发者短期用量会回升，周刷新节点不变意味着长期配额节奏无需重新规划。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2136233307503525904",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Antigravity 已重置 Gemini 配额",
+        "每周刷新时间保持不变",
+        "信息来自个人社交账号"
+      ],
+      "confidenceReason": "单一来源，个人社媒发布"
+    },
+    {
+      "id": "n35",
+      "title": "Exa 推出开源支持计划，提供现金与 API 额度",
+      "category": "Agent",
+      "summary": "Exa 推出开源支持计划 Exa for Open Source，向开源项目提供现金资助与 API 额度两类支持。输入未给出申请门槛、额度上限与评审流程，计划由 Exa 官方博客公布。",
+      "whyItMatters": "依赖搜索 API 的开源 Agent 与研究项目可借此压低调用成本，但额度上限与申请条件尚未公开，需先向官方确认。",
+      "sourceName": "Exa",
+      "sourceDisplayName": "Exa",
+      "sourceUrl": "https://exa.ai/blog/exa-for-open-source",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Exa 推出 Exa for Open Source 支持计划",
+        "支持形式包括现金与 API 额度"
+      ],
+      "confidenceReason": "官方发布，仅标题级细节"
+    },
+    {
+      "id": "n3",
+      "title": "OpenAI 发布 EIM-1 详细调查报告，主题涉及 Agent 意外行为",
+      "category": "产品",
+      "summary": "OpenAI 发布 EIM-1 的详细调查报告，官方页面主题聚焦 Agent 在实验环境中的意外行为。输入未给出样本规模、涉及模型版本与最终结论，仅确认完整报告已对外公开。",
+      "whyItMatters": "自建 Agent 的团队可对照该报告排查同类失效模式，但缺少样本量与方法细节前，不宜直接当作安全结论引用。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 发布 EIM-1 详细调查报告",
+        "报告主题为 Agent 的意外行为"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n18",
+      "title": "OpenAI 上线专题页，介绍人类与 GPT-Ada 协作生成可编辑 3D 动画",
+      "category": "模型",
+      "summary": "OpenAI 上线官方专题页，详解人类与 GPT-Ada 协作生成可编辑 3D 动画的流程。页面强调输出结果可编辑而非仅生成视频，输入未说明所用模型版本与开放范围。",
+      "whyItMatters": "动画与游戏内容团队可据此评估把 GPT-Ada 接入预制作环节，可编辑性决定产物能否进入现有制作管线。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/animating-worlds/",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "OpenAI",
+        "GPT"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 上线官方专题页",
+        "由人类与 GPT-Ada 协作完成",
+        "输出为可编辑 3D 动画"
+      ],
+      "confidenceReason": "官方发布，仅专题页标题"
+    },
+    {
+      "id": "n7",
+      "title": "开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议",
+      "category": "Agent",
+      "summary": "开发者 yetone 在 GitHub 开源 AI agent 客户端 Alma，采用 MIT 许可协议。输入未披露其支持的模型、核心功能清单与版本号，项目处于代码刚公开的状态。",
+      "whyItMatters": "MIT 协议允许商用与二次修改，想自建 Agent 客户端的团队可将其作为底座，但需先评估维护活跃度与依赖。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "yetone 开源 AI agent 客户端 Alma",
+        "采用 MIT 许可协议",
+        "代码托管在 GitHub"
+      ],
+      "confidenceReason": "单一来源，项目仓库信息"
+    },
+    {
+      "id": "n8",
+      "title": "Mistral 为 Vibe 推出改进版编码 agent harness",
+      "category": "Agent",
+      "summary": "Mistral 通过官方账号宣布为 Vibe 推出改进版 coding agent harness，用于支撑其代码类 agent 任务。输入未说明具体改动点、支持语言与发布时间，细节需看原始公告。",
+      "whyItMatters": "使用 Vibe 处理代码任务的团队需重新验证改动后的工具调用与代码修改行为，避免旧有提示与流程失效。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://x.com/MistralAI/status/2136113685974421903",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "Agent",
+        "Coding"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Mistral 为 Vibe 推出改进版 coding agent harness",
+        "信息由 Mistral 官方账号发布"
+      ],
+      "confidenceReason": "官方发布，社交账号公告"
+    },
+    {
+      "id": "n20",
+      "title": "Google 推出网络防御模型 Gemini Helium for cyber，仅向获批账号开放",
+      "category": "模型",
+      "summary": "Google 在官方博客推出面向网络防御的 Gemini Helium for cyber 模型，目前仅向获批账号开放，未公布公开申请时间与定价。输入未提供模型规模与基准测试数据。",
+      "whyItMatters": "安全团队需先通过审批才能调用该模型，短期应重点确认其是否覆盖威胁分析场景，而非直接纳入生产流程。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Google 推出 Gemini Helium for cyber",
+        "面向网络防御场景",
+        "仅限获批账号使用"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n37",
+      "title": "Anthropic 与数学家 David Jordan 发布并开源量子拓扑数学库",
+      "category": "研究",
+      "summary": "Anthropic 与数学家 David Jordan 合作发布并开源量子拓扑数学库，官方研究页面以 Tools for a Golden Library 为题介绍。输入未给出代码规模、许可证与运行环境要求。",
+      "whyItMatters": "数学与量子方向研究者可直接复用该库做计算与形式化工作，减少自建基础工具的成本，生产用途仍需评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Anthropic",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Anthropic 与 David Jordan 共同发布",
+        "开源量子拓扑数学库"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n21",
+      "title": "智谱正式开源 GLM-5.4，采用 Loop Transformer 架构",
+      "category": "模型",
+      "summary": "智谱在 Hugging Face 的 zai-org 仓库正式开源 GLM-5.4 大模型，该模型采用 Loop Transformer 架构。输入未披露参数规模、开源许可证与评测成绩，需在模型页自行核实。",
+      "whyItMatters": "Loop Transformer 进入公开权重发布，团队可在自有算力上实测该架构与常规 Transformer 的推理成本差异，选型不再只依赖闭源 API。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "智谱",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "智谱开源 GLM-5.4 大模型",
+        "采用 Loop Transformer 架构",
+        "权重托管于 Hugging Face"
+      ],
+      "confidenceReason": "官方发布，模型仓库可查"
+    },
+    {
+      "id": "n4",
+      "title": "OpenAI 更新研究加速报告，纳入 7 个未公开内部模型",
+      "category": "研究",
+      "summary": "OpenAI 更新研究加速报告，将 7 个未公开的内部模型纳入统计。输入未披露这些模型的能力定位、用途与是否对外提供，报告口径已从公开产品扩展到内部模型。",
+      "whyItMatters": "外部观察者若只看公开产品会低估 OpenAI 的实际迭代速度，报告口径变化会直接影响对其研究节奏的判断。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 更新研究加速报告",
+        "纳入 7 个未公开内部模型"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n13",
+      "title": "Google DeepMind 等发布 Gemini 4 医学能力报告",
+      "category": "研究",
+      "summary": "Google DeepMind 等机构在 arXiv 发布 Gemini 4 的医学能力报告。输入未提供具体基准名称、得分与临床验证设计，报告以预印本形式公开，详细结论需查阅原文。",
+      "whyItMatters": "医疗场景评估是否采用 Gemini 4 时，应核对报告中基准范围与失败案例，预印本形式意味着尚未完成同行评议。",
+      "sourceName": "arXiv",
+      "sourceDisplayName": "arXiv",
+      "sourceUrl": "https://arxiv.org/html/2612.38225",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "DeepMind"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Google DeepMind 等发布 Gemini 4 医学能力报告",
+        "报告以 arXiv 预印本形式公开"
+      ],
+      "confidenceReason": "官方发布，预印本单一来源"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 40,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}

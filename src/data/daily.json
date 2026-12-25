@@ -1,104 +1,58 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:35:32.829Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:49:13.191Z",
   "status": "ai",
   "statusNote": "摘要与总评已由 AI 改写。",
   "overview": {
-    "verdict": "模型层信号最密集：智谱 GLM-5.4 换架构开源，Google 推网络安全专用模型，OpenAI 加码 3D 动画与声音生成。",
+    "verdict": "开源大模型与垂直专用模型同日推进，Agent 行为审计和内部模型披露正成为新的信息焦点。",
     "keywords": [
       "开源",
-      "OpenAI",
-      "GPT"
+      "Google",
+      "Gemini"
     ],
     "heatIndex": 78,
     "sourceCount": 4
   },
   "topStoryIds": [
-    "n5",
-    "n4",
-    "n2"
+    "n21",
+    "n3",
+    "n20"
   ],
   "items": [
     {
-      "id": "n19",
-      "title": "Exa 推出开源支持计划，提供现金与 API 额度",
-      "category": "Agent",
-      "summary": "Exa 宣布推出开源支持计划 Exa for Open Source，面向开源项目提供现金资助与 API 额度两类支持。具体申请条件、额度规模与审核方式以官方博客说明为准。",
-      "whyItMatters": "开源维护者可直接用补贴抵扣检索与搜索 API 费用，降低给项目接入 Exa 检索能力的前期成本。",
-      "sourceName": "Exa",
-      "sourceDisplayName": "Exa",
-      "sourceUrl": "https://exa.ai/blog/exa-for-open-source",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 87,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "计划名称 Exa for Open Source",
-        "支持形式为现金与 API 额度"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
       "id": "n2",
-      "title": "OpenAI 发布专题页，详解人机协作生成可编辑 3D 动画",
-      "category": "模型",
-      "summary": "OpenAI 上线官方专题页 Animating Worlds，详解人类与 GPT-Ada 协作生成可编辑 3D 动画的流程。页面展示的是模型在动画制作环节的协作方式，未披露开放范围与计价信息。",
-      "whyItMatters": "动画与游戏团队可据此判断 3D 资产生成能否进生产管线，减少手工关键帧与绑定环节的人力投入。",
-      "sourceName": "OpenAI",
-      "sourceDisplayName": "OpenAI",
-      "sourceUrl": "https://openai.com/index/animating-worlds/",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 82,
+      "title": "腾讯发布并开源多模态模型 Hy4.1 flash",
+      "category": "开源",
+      "summary": "腾讯发布并开源多模态模型 Hy4.1 flash，相关更新记录出现在混元官方模型更新日志页面。输入未披露参数规模、开源协议与评测结果，开发者需查看日志了解具体能力范围。",
+      "whyItMatters": "需要自部署多模态能力的开发者多了一个开源选项，但选型前仍需确认原始日志中未给出的参数规模与许可证条件。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯混元",
+      "sourceUrl": "https://hunyuan.tencent.com/model/hy-model/update-log",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 89,
       "confidence": "high",
       "tags": [
-        "OpenAI",
-        "GPT"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "专题页名为 Animating Worlds",
-        "涉及模型为 GPT-Ada",
-        "产出可编辑的 3D 动画"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n30",
-      "title": "Zyphra 开源音频语言模型 ZONOS3-Small",
-      "category": "模型",
-      "summary": "Zyphra 发布并开源音频语言模型 ZONOS3-Small，权重与介绍已上线官网。该模型归入 ZONOS3 系列的 Small 档，面向音频语言任务；公告未给出参数规模与评测数据。",
-      "whyItMatters": "自托管音频模型多一个可选项，语音交互产品可评估用开源权重替代闭源音频 API 的成本与合规代价。",
-      "sourceName": "Zyphra",
-      "sourceDisplayName": "Zyphra",
-      "sourceUrl": "https://www.zyphra.com/our-work/zonos3-small",
-      "publishedAt": "2026-12-23T01:52:40.000Z",
-      "impactScore": 81,
-      "confidence": "high",
-      "tags": [
+        "多模态",
         "开源"
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "模型名 ZONOS3-Small",
-        "由 Zyphra 发布并开源",
-        "定位 Small 档音频语言模型"
+        "腾讯发布并开源多模态模型 Hy4.1 flash",
+        "更新记录发布于混元官方更新日志"
       ],
-      "confidenceReason": "官方发布"
+      "confidenceReason": "官方发布，信息仅限标题级"
     },
     {
-      "id": "n4",
-      "title": "Google 推出网络防御模型 Gemini Helium for cyber，限获批账号",
+      "id": "n1",
+      "title": "Google Antigravity 重置 Gemini 配额，周度刷新节点不变",
       "category": "模型",
-      "summary": "Google 在官方博客发布网络防御专用模型 Gemini Helium for cyber，目前仅向获批账号开放。该模型面向网络安全防御场景，与通用 Gemini 分开，官方未公布定价与全面开放时间。",
-      "whyItMatters": "安全团队需走账号审批才能评估该模型，短期更可能用于告警分析与攻防演练试点，而非全员铺开。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 80,
+      "summary": "有渠道称 Google Antigravity 已重置 Gemini 配额，但每周刷新的时间节点保持不变。信息来自个人社交账号，Google 未同步发布说明，开发者需自行核对账户剩余额度。",
+      "whyItMatters": "依赖 Antigravity 调用 Gemini 的开发者短期用量会回升，周刷新节点不变意味着长期配额节奏无需重新规划。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2136233307503525904",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 83,
       "confidence": "high",
       "tags": [
         "Google",
@@ -106,178 +60,67 @@
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "模型定位为网络防御",
-        "名称 Gemini Helium for cyber",
-        "访问权限仅限获批账号"
+        "Antigravity 已重置 Gemini 配额",
+        "每周刷新时间保持不变",
+        "信息来自个人社交账号"
       ],
-      "confidenceReason": "官方发布"
+      "confidenceReason": "单一来源，个人社媒发布"
     },
     {
-      "id": "n21",
-      "title": "Anthropic 与数学家 David Jordan 合作发布并开源量子拓扑数学库",
-      "category": "研究",
-      "summary": "Anthropic 与数学家 David Jordan 联合发布并开源一套用于量子拓扑的数学工具库，项目介绍见 Anthropic 研究页面。公告将其定位为面向该数学分支的基础工具建设，未披露具体模块清单。",
-      "whyItMatters": "数学与理论物理研究者可复用这套开源工具，省去重复实现拓扑计算代码的工作量；对 AI 工程侧影响有限。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 80,
-      "confidence": "high",
-      "tags": [
-        "Anthropic",
-        "开源"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "Anthropic 与 David Jordan 联合发布",
-        "项目已开源",
-        "方向为量子拓扑数学工具"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n5",
-      "title": "智谱正式开源 GLM-5.4 大模型，采用 Loop Transformer 架构",
-      "category": "模型",
-      "summary": "智谱在 Hugging Face 正式开源 GLM-5.4 大模型，模型卡显示其采用 Loop Transformer 架构。这是 GLM 系列的新一代开源权重发布，开发者可直接下载；本次页面未列出参数规模与完整评测。",
-      "whyItMatters": "Loop Transformer 从论文走向公开权重，团队可自行微调，并对比循环式架构在长程任务上的实际表现。",
-      "sourceName": "Hugging Face",
-      "sourceDisplayName": "智谱",
-      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 79,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "智谱开源 GLM-5.4",
-        "架构为 Loop Transformer",
-        "托管于 Hugging Face 的 zai-org"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n25",
-      "title": "Kimi 发布首款 Flash 模型 Kimi K3.2 Flash",
-      "category": "模型",
-      "summary": "Kimi 在官网博客发布 Kimi K3.2 Flash，为其首个 Flash 系列模型。命名上延续 K3.2 主线，主打更快的响应档位；官方公告未在此次信息中给出速度倍数、价格与基准成绩。",
-      "whyItMatters": "延迟敏感场景多了一个快档候选，接入方需实测长上下文与工具调用稳定性，再决定是否替换现有模型。",
-      "sourceName": "Kimi",
-      "sourceDisplayName": "Kimi",
-      "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "publishedAt": "2026-12-23T01:52:40.000Z",
-      "impactScore": 79,
-      "confidence": "high",
-      "tags": [
-        "Kimi"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "Kimi 首款 Flash 模型",
-        "型号为 Kimi K3.2 Flash",
-        "发布于 Kimi 官网博客"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n26",
-      "title": "Claude 推出保存网站登录信息功能，默认需 passkey 批准",
-      "category": "模型",
-      "summary": "Claude 更新浏览器任务能力，新增保存网站登录信息功能，供其在执行浏览器任务时复用。默认情况下调用已保存凭据需 passkey 批准，以降低自动操作带来的账号风险，变更记录见官方 changelog。",
-      "whyItMatters": "让 agent 代跑登录流程时企业需先定授权策略，安全管理员要明确是否允许保存站点凭据及审批方式。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://claude.com/changelog/saved-logins-for-browser-tasks",
-      "publishedAt": "2026-12-23T01:52:40.000Z",
-      "impactScore": 78,
-      "confidence": "high",
-      "tags": [
-        "Claude"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "面向浏览器任务保存登录信息",
-        "默认需 passkey 批准",
-        "变更记于 Claude changelog"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n33",
-      "title": "Earendil 发布开源 agent 平台 Pi Roam 公开 alpha 版",
+      "id": "n35",
+      "title": "Exa 推出开源支持计划，提供现金与 API 额度",
       "category": "Agent",
-      "summary": "Earendil 通过官方文档发布开源 agent 平台 Pi Roam 的公开 alpha 版本，代码与使用说明已向开发者开放。当前处于早期测试阶段，文档未在此次信息中说明支持的模型范围与稳定性承诺。",
-      "whyItMatters": "想自建 agent 运行环境的团队多一个开源基座可选，alpha 阶段更适合内部试验而非生产部署。",
-      "sourceName": "Earendil",
-      "sourceDisplayName": "Earendil",
-      "sourceUrl": "https://docs.earendil.com/pi/latest/roam",
-      "publishedAt": "2026-12-23T01:52:40.000Z",
-      "impactScore": 78,
+      "summary": "Exa 推出开源支持计划 Exa for Open Source，向开源项目提供现金资助与 API 额度两类支持。输入未给出申请门槛、额度上限与评审流程，计划由 Exa 官方博客公布。",
+      "whyItMatters": "依赖搜索 API 的开源 Agent 与研究项目可借此压低调用成本，但额度上限与申请条件尚未公开，需先向官方确认。",
+      "sourceName": "Exa",
+      "sourceDisplayName": "Exa",
+      "sourceUrl": "https://exa.ai/blog/exa-for-open-source",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 83,
       "confidence": "high",
       "tags": [
-        "Agent",
         "开源"
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "Pi Roam 为开源 agent 平台",
-        "当前版本为公开 alpha",
-        "发布方为 Earendil"
+        "Exa 推出 Exa for Open Source 支持计划",
+        "支持形式包括现金与 API 额度"
       ],
-      "confidenceReason": "官方发布"
+      "confidenceReason": "官方发布，仅标题级细节"
     },
     {
-      "id": "n7",
-      "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体",
-      "category": "模型",
-      "summary": "面壁智能在 GitHub OpenBMB 仓库发布 MiniCPM-o 5.5，定位全模态智能体。其英文文档显示该版本延续小尺寸多模态路线，面向端侧与本地部署，未列出参数量与榜单成绩细节。",
-      "whyItMatters": "端侧多模态落地团队可据此评估本地智能体的语音与视觉能力，减少对云端多模态接口的调用依赖。",
-      "sourceName": "GitHub",
-      "sourceDisplayName": "面壁智能",
-      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md",
-      "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 77,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "名称为 MiniCPM-o 5.5",
-        "定位全模态智能体",
-        "托管于 OpenBMB/MiniCPM-o 仓库"
-      ],
-      "confidenceReason": "官方发布"
-    },
-    {
-      "id": "n27",
-      "title": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
+      "id": "n3",
+      "title": "OpenAI 发布 EIM-1 详细调查报告，主题涉及 Agent 意外行为",
       "category": "产品",
-      "summary": "OpenAI 为 Dot 推出会议笔记功能，支持私密提问与自动跟进",
-      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "summary": "OpenAI 发布 EIM-1 的详细调查报告，官方页面主题聚焦 Agent 在实验环境中的意外行为。输入未给出样本规模、涉及模型版本与最终结论，仅确认完整报告已对外公开。",
+      "whyItMatters": "自建 Agent 的团队可对照该报告排查同类失效模式，但缺少样本量与方法细节前，不宜直接当作安全结论引用。",
       "sourceName": "OpenAI",
       "sourceDisplayName": "OpenAI",
-      "sourceUrl": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-      "publishedAt": "2026-12-23T01:52:40.000Z",
-      "impactScore": 77,
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 81,
       "confidence": "high",
       "tags": [
         "OpenAI"
       ],
-      "aiEnhanced": false
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 发布 EIM-1 详细调查报告",
+        "报告主题为 Agent 的意外行为"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
     },
     {
-      "id": "n1",
-      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力，接入专用模型",
+      "id": "n18",
+      "title": "OpenAI 上线专题页，介绍人类与 GPT-Ada 协作生成可编辑 3D 动画",
       "category": "模型",
-      "summary": "OpenAI 帮助中心说明，ChatGPT 与 Codex 的声音生成能力已升级并接入专用模型，用于生成音效类内容。此次把声音生成从通用对话能力中单列，文档未给出可用地区与配额细节。",
-      "whyItMatters": "开发者做界面音效或原型音轨时可直接在 ChatGPT、Codex 内生成，省去外接第三方音效库与素材授权流程。",
+      "summary": "OpenAI 上线官方专题页，详解人类与 GPT-Ada 协作生成可编辑 3D 动画的流程。页面强调输出结果可编辑而非仅生成视频，输入未说明所用模型版本与开放范围。",
+      "whyItMatters": "动画与游戏内容团队可据此评估把 GPT-Ada 接入预制作环节，可编辑性决定产物能否进入现有制作管线。",
       "sourceName": "OpenAI",
       "sourceDisplayName": "OpenAI",
-      "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "sourceUrl": "https://openai.com/index/animating-worlds/",
       "publishedAt": "2026-12-24T01:46:01.000Z",
-      "impactScore": 76,
+      "impactScore": 78,
       "confidence": "high",
       "tags": [
         "OpenAI",
@@ -285,11 +128,175 @@
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "覆盖 ChatGPT 与 Codex",
-        "声音生成接入专用模型",
-        "说明见 OpenAI 帮助中心"
+        "OpenAI 上线官方专题页",
+        "由人类与 GPT-Ada 协作完成",
+        "输出为可编辑 3D 动画"
       ],
-      "confidenceReason": "官方发布"
+      "confidenceReason": "官方发布，仅专题页标题"
+    },
+    {
+      "id": "n7",
+      "title": "开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议",
+      "category": "Agent",
+      "summary": "开发者 yetone 在 GitHub 开源 AI agent 客户端 Alma，采用 MIT 许可协议。输入未披露其支持的模型、核心功能清单与版本号，项目处于代码刚公开的状态。",
+      "whyItMatters": "MIT 协议允许商用与二次修改，想自建 Agent 客户端的团队可将其作为底座，但需先评估维护活跃度与依赖。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "yetone 开源 AI agent 客户端 Alma",
+        "采用 MIT 许可协议",
+        "代码托管在 GitHub"
+      ],
+      "confidenceReason": "单一来源，项目仓库信息"
+    },
+    {
+      "id": "n8",
+      "title": "Mistral 为 Vibe 推出改进版编码 agent harness",
+      "category": "Agent",
+      "summary": "Mistral 通过官方账号宣布为 Vibe 推出改进版 coding agent harness，用于支撑其代码类 agent 任务。输入未说明具体改动点、支持语言与发布时间，细节需看原始公告。",
+      "whyItMatters": "使用 Vibe 处理代码任务的团队需重新验证改动后的工具调用与代码修改行为，避免旧有提示与流程失效。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "Mistral AI",
+      "sourceUrl": "https://x.com/MistralAI/status/2136113685974421903",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "Agent",
+        "Coding"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Mistral 为 Vibe 推出改进版 coding agent harness",
+        "信息由 Mistral 官方账号发布"
+      ],
+      "confidenceReason": "官方发布，社交账号公告"
+    },
+    {
+      "id": "n20",
+      "title": "Google 推出网络防御模型 Gemini Helium for cyber，仅向获批账号开放",
+      "category": "模型",
+      "summary": "Google 在官方博客推出面向网络防御的 Gemini Helium for cyber 模型，目前仅向获批账号开放，未公布公开申请时间与定价。输入未提供模型规模与基准测试数据。",
+      "whyItMatters": "安全团队需先通过审批才能调用该模型，短期应重点确认其是否覆盖威胁分析场景，而非直接纳入生产流程。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Google 推出 Gemini Helium for cyber",
+        "面向网络防御场景",
+        "仅限获批账号使用"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n37",
+      "title": "Anthropic 与数学家 David Jordan 发布并开源量子拓扑数学库",
+      "category": "研究",
+      "summary": "Anthropic 与数学家 David Jordan 合作发布并开源量子拓扑数学库，官方研究页面以 Tools for a Golden Library 为题介绍。输入未给出代码规模、许可证与运行环境要求。",
+      "whyItMatters": "数学与量子方向研究者可直接复用该库做计算与形式化工作，减少自建基础工具的成本，生产用途仍需评估。",
+      "sourceName": "Anthropic",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Anthropic",
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Anthropic 与 David Jordan 共同发布",
+        "开源量子拓扑数学库"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n21",
+      "title": "智谱正式开源 GLM-5.4，采用 Loop Transformer 架构",
+      "category": "模型",
+      "summary": "智谱在 Hugging Face 的 zai-org 仓库正式开源 GLM-5.4 大模型，该模型采用 Loop Transformer 架构。输入未披露参数规模、开源许可证与评测成绩，需在模型页自行核实。",
+      "whyItMatters": "Loop Transformer 进入公开权重发布，团队可在自有算力上实测该架构与常规 Transformer 的推理成本差异，选型不再只依赖闭源 API。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "智谱",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "publishedAt": "2026-12-24T01:46:01.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "智谱开源 GLM-5.4 大模型",
+        "采用 Loop Transformer 架构",
+        "权重托管于 Hugging Face"
+      ],
+      "confidenceReason": "官方发布，模型仓库可查"
+    },
+    {
+      "id": "n4",
+      "title": "OpenAI 更新研究加速报告，纳入 7 个未公开内部模型",
+      "category": "研究",
+      "summary": "OpenAI 更新研究加速报告，将 7 个未公开的内部模型纳入统计。输入未披露这些模型的能力定位、用途与是否对外提供，报告口径已从公开产品扩展到内部模型。",
+      "whyItMatters": "外部观察者若只看公开产品会低估 OpenAI 的实际迭代速度，报告口径变化会直接影响对其研究节奏的判断。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 更新研究加速报告",
+        "纳入 7 个未公开内部模型"
+      ],
+      "confidenceReason": "官方发布，仅标题级信息"
+    },
+    {
+      "id": "n13",
+      "title": "Google DeepMind 等发布 Gemini 4 医学能力报告",
+      "category": "研究",
+      "summary": "Google DeepMind 等机构在 arXiv 发布 Gemini 4 的医学能力报告。输入未提供具体基准名称、得分与临床验证设计，报告以预印本形式公开，详细结论需查阅原文。",
+      "whyItMatters": "医疗场景评估是否采用 Gemini 4 时，应核对报告中基准范围与失败案例，预印本形式意味着尚未完成同行评议。",
+      "sourceName": "arXiv",
+      "sourceDisplayName": "arXiv",
+      "sourceUrl": "https://arxiv.org/html/2612.38225",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "DeepMind"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Google DeepMind 等发布 Gemini 4 医学能力报告",
+        "报告以 arXiv 预印本形式公开"
+      ],
+      "confidenceReason": "官方发布，预印本单一来源"
     }
   ],
   "sources": [
@@ -297,7 +304,7 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 48,
+      "itemCount": 40,
       "note": "日报型来源，已拆解 2 期"
     },
     {
