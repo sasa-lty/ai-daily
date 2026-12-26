@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:30:00.458Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-26：今日信号集中在「模型」「Agent」方向，共筛选 12 条；热度最高的是「腾讯发布并开源多模态模型 Hy4.1 flash」。",
+    "keywords": [
+      "开源",
+      "Agent",
+      "多模态"
+    ],
+    "heatIndex": 78,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n15",
+    "n7",
+    "n1"
+  ],
+  "items": [
+    {
+      "id": "n15",
+      "title": "腾讯发布并开源多模态模型 Hy4.1 flash",
+      "category": "开源",
+      "summary": "腾讯发布并开源多模态模型 Hy4.1 flash",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://hunyuan.tencent.com/model/hy-model/update-log",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 85,
+      "confidence": "high",
+      "tags": [
+        "多模态",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "蚂蚁集团发布并开源终端 coding agent Ling-Harness",
+      "category": "Agent",
+      "summary": "蚂蚁集团发布并开源终端 coding agent Ling-Harness",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 84,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "Coding",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地",
+      "category": "产品",
+      "summary": "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136547424890200433",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 83,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨",
+      "category": "模型",
+      "summary": "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨",
+      "whyItMatters": "涉及多模态的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "多模态",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "category": "模型",
+      "summary": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/tyDDVzk_0ERs4qQIkepGHQ",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n14",
+      "title": "Google Antigravity 重置 Gemini 配额，周刷新时间不变",
+      "category": "模型",
+      "summary": "Google Antigravity 重置 Gemini 配额，周刷新时间不变",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2136233307503525904",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n16",
+      "title": "OpenAI 发布 EIM-1 详细调查报告",
+      "category": "产品",
+      "summary": "OpenAI 发布 EIM-1 详细调查报告",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "OpenAI",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图",
+      "category": "模型",
+      "summary": "DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图",
+      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "DeepSeek",
+      "sourceDisplayName": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/guides/search/",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "Google Antigravity 应用支持 30 种界面语言，包含简体和繁体中文",
+      "category": "产品",
+      "summary": "Google Antigravity 应用支持 30 种界面语言，包含简体和繁体中文",
+      "whyItMatters": "Google的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/antigravity/status/2136339492994711864",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "报道称开源 AI 支持者商讨在华盛顿组建联盟",
+      "category": "开源",
+      "summary": "报道称开源 AI 支持者商讨在华盛顿组建联盟",
+      "whyItMatters": "权重或代码开放意味着可自部署与二次开发，直接影响私有化成本与技术选型。",
+      "sourceName": "Semafor",
+      "sourceDisplayName": "Semafor",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n20",
+      "title": "开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议",
+      "category": "Agent",
+      "summary": "开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n21",
+      "title": "Mistral 为 Vibe 推出改进版 coding agent harness",
+      "category": "Agent",
+      "summary": "Mistral 为 Vibe 推出改进版 coding agent harness",
+      "whyItMatters": "Mistral相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/MistralAI/status/2136113685974421903",
+      "publishedAt": "2026-12-25T01:25:54.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Mistral",
+        "Agent",
+        "Coding"
+      ],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 29,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
