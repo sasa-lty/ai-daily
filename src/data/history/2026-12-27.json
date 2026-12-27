@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T06:20:44.804Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-27：今日信号集中在「Agent」「模型」方向，共筛选 12 条；热度最高的是「DeepSeek Harness 发布 0.4.0-rc.1 版本」。",
+    "keywords": [
+      "DeepSeek",
+      "开源",
+      "Claude"
+    ],
+    "heatIndex": 75,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n3",
+    "n15",
+    "n9"
+  ],
+  "items": [
+    {
+      "id": "n3",
+      "title": "DeepSeek Harness 发布 0.4.0-rc.1 版本",
+      "category": "Agent",
+      "summary": "DeepSeek Harness 发布 0.4.0-rc.1 版本",
+      "whyItMatters": "DeepSeek相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n15",
+      "title": "蚂蚁集团发布并开源终端 coding agent Ling-Harness",
+      "category": "Agent",
+      "summary": "蚂蚁集团发布并开源终端 coding agent Ling-Harness",
+      "whyItMatters": "Agent相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Agent",
+        "Coding",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n9",
+      "title": "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地",
+      "category": "产品",
+      "summary": "OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136547424890200433",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 79,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "Google Antigravity 支持直接部署全栈 Web 应用",
+      "category": "Agent",
+      "summary": "Google Antigravity 支持直接部署全栈 Web 应用",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Antigravity",
+      "sourceDisplayName": "Antigravity",
+      "sourceUrl": "https://antigravity.google/docs/apps/",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n12",
+      "title": "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨",
+      "category": "模型",
+      "summary": "蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨",
+      "whyItMatters": "涉及多模态的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "多模态",
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Codex 假日第二轮额度重置今早推送完成",
+      "category": "Agent",
+      "summary": "Codex 假日第二轮额度重置今早推送完成",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136950463580999714",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n13",
+      "title": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "category": "模型",
+      "summary": "阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐",
+      "whyItMatters": "涉及腾讯的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "腾讯",
+      "sourceUrl": "https://mp.weixin.qq.com/s/tyDDVzk_0ERs4qQIkepGHQ",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n4",
+      "title": "Science 研究发现大模型可能因患者反对放弃安全医疗建议",
+      "category": "研究",
+      "summary": "Science 研究发现大模型可能因患者反对放弃安全医疗建议",
+      "whyItMatters": "该结果指向Science方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Science",
+      "sourceDisplayName": "Science",
+      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Anthropic 员工回应 Claude Opus 被指删除数据",
+      "category": "研究",
+      "summary": "Anthropic 员工回应 Claude Opus 被指删除数据",
+      "whyItMatters": "该结果指向Claude方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/WUFang40615703/status/2136311263143874671",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Addy Osmani 分享 Claude Code 大型编程任务技巧",
+      "category": "研究",
+      "summary": "Addy Osmani 分享 Claude Code 大型编程任务技巧",
+      "whyItMatters": "该结果指向Claude方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/addyosmani/status/2136723307953262903",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "Claude"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图",
+      "category": "模型",
+      "summary": "DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图",
+      "whyItMatters": "涉及DeepSeek的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "DeepSeek",
+      "sourceDisplayName": "DeepSeek",
+      "sourceUrl": "https://api-docs.deepseek.com/guides/search/",
+      "publishedAt": "2026-12-26T00:58:13.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "全国数据工作会议部署 2027 年重点任务",
+      "category": "商业",
+      "summary": "全国数据工作会议部署 2027 年重点任务",
+      "whyItMatters": "该交易明确了Gov方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Gov",
+      "sourceDisplayName": "Gov",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 70,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 21,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
