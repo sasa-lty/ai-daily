@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T07:15:39.616Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-28：今日信号集中在「Agent」「研究」方向，共筛选 12 条；热度最高的是「Google DeepMind 为 Gemini 逐步推出密码分析护栏」。",
+    "keywords": [
+      "Google",
+      "OpenAI",
+      "Gemini"
+    ],
+    "heatIndex": 73,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n4",
+    "n12",
+    "n1"
+  ],
+  "items": [
+    {
+      "id": "n4",
+      "title": "Google DeepMind 为 Gemini 逐步推出密码分析护栏",
+      "category": "商业",
+      "summary": "Google DeepMind 为 Gemini 逐步推出密码分析护栏",
+      "whyItMatters": "该交易明确了Google方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n12",
+      "title": "DeepSeek Harness 发布 0.4.0-rc.1 版本",
+      "category": "Agent",
+      "summary": "DeepSeek Harness 发布 0.4.0-rc.1 版本",
+      "whyItMatters": "DeepSeek相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "OpenAI Codex 发放新一轮节日额度重置",
+      "category": "Agent",
+      "summary": "OpenAI Codex 发放新一轮节日额度重置",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "OpenAI 声称证明数域上阿贝尔簇的完整 BSD 猜想",
+      "category": "研究",
+      "summary": "OpenAI 声称证明数域上阿贝尔簇的完整 BSD 猜想",
+      "whyItMatters": "该结果指向OpenAI方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "Hanwen Jiang 质疑 KV cache 问题被完全解决的说法",
+      "category": "研究",
+      "summary": "Hanwen Jiang 质疑 KV cache 问题被完全解决的说法",
+      "whyItMatters": "该结果指向综合来源方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/hanwenjiang1/status/2136764247548055990",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "报道称黑客借 AI 入侵多家支付机构银企直联账户",
+      "category": "商业",
+      "summary": "报道称黑客借 AI 入侵多家支付机构银企直联账户",
+      "whyItMatters": "该交易明确了Caixin方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Caixin",
+      "sourceDisplayName": "Caixin",
+      "sourceUrl": "https://finance.caixin.com/2026-12-26/102519369.html",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n10",
+      "title": "Google Antigravity 支持直接部署全栈 Web 应用",
+      "category": "Agent",
+      "summary": "Google Antigravity 支持直接部署全栈 Web 应用",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Antigravity",
+      "sourceDisplayName": "Antigravity",
+      "sourceUrl": "https://antigravity.google/docs/apps/",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Google"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "马斯克晒出 Grok 4.8 候选模型内部 AA 跑分",
+      "category": "模型",
+      "summary": "马斯克晒出 Grok 4.8 候选模型内部 AA 跑分",
+      "whyItMatters": "涉及Grok的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Testingcatalog",
+      "sourceDisplayName": "Testingcatalog",
+      "sourceUrl": "https://testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "Grok"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n11",
+      "title": "Codex 假日第二轮额度重置今早推送完成",
+      "category": "Agent",
+      "summary": "Codex 假日第二轮额度重置今早推送完成",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136950463580999714",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "Google AI Studio 预告通过自选 coding agent 免费部署应用",
+      "category": "Agent",
+      "summary": "Google AI Studio 预告通过自选 coding agent 免费部署应用",
+      "whyItMatters": "Google相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/OfficialLoganK/status/2137237622418530322",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 70,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Agent",
+        "Coding"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "Anthropic 成员称 Claude Desktop 设备检查测试已关闭",
+      "category": "模型",
+      "summary": "Anthropic 成员称 Claude Desktop 设备检查测试已关闭",
+      "whyItMatters": "涉及Claude的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/addyosmani/status/2137276318526148657",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 69,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n13",
+      "title": "Science 研究发现大模型可能因患者反对放弃安全医疗建议",
+      "category": "研究",
+      "summary": "Science 研究发现大模型可能因患者反对放弃安全医疗建议",
+      "whyItMatters": "该结果指向Science方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "Science",
+      "sourceDisplayName": "Science",
+      "sourceUrl": "https://www.science.org/doi/10.1126/science.ael6556",
+      "publishedAt": "2026-12-27T01:19:41.000Z",
+      "impactScore": 69,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 17,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
