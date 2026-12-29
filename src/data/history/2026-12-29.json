@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:34:54.426Z",
+  "status": "rule",
+  "statusNote": "未配置 API key 或 AI 增强失败，使用规则摘要。",
+  "overview": {
+    "verdict": "2026-12-29：今日信号集中在「Agent」「模型」方向，共筛选 12 条；热度最高的是「vLLM Semantic Router 团队发布并开源 MOBIUS-1 Flash 决策模型」。",
+    "keywords": [
+      "OpenAI",
+      "开源",
+      "Google"
+    ],
+    "heatIndex": 75,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n4",
+    "n3",
+    "n7"
+  ],
+  "items": [
+    {
+      "id": "n4",
+      "title": "vLLM Semantic Router 团队发布并开源 MOBIUS-1 Flash 决策模型",
+      "category": "模型",
+      "summary": "vLLM Semantic Router 团队发布并开源 MOBIUS-1 Flash 决策模型",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Vllm-sr",
+      "sourceDisplayName": "Vllm-sr",
+      "sourceUrl": "https://vllm-sr.ai/blog/mobius-1-flash/",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 87,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n3",
+      "title": "三呆科技开源 MAGI-2 音视频生成基础模型",
+      "category": "模型",
+      "summary": "三呆科技开源 MAGI-2 音视频生成基础模型",
+      "whyItMatters": "涉及开源的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/sand-ai/MAGI-2",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "开源",
+        "视频生成"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n7",
+      "title": "DeepSeek Harness 推出官方 Linux AppImage 安装包",
+      "category": "Agent",
+      "summary": "DeepSeek Harness 推出官方 Linux AppImage 安装包",
+      "whyItMatters": "DeepSeek相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/tianyi/status/2137539406747816359",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n1",
+      "title": "OpenAI Codex 启动第四轮节日额度重置",
+      "category": "产品",
+      "summary": "OpenAI Codex 启动第四轮节日额度重置",
+      "whyItMatters": "OpenAI的功能变化直接影响现有使用流程与替代方案评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n8",
+      "title": "阶跃星辰推出 Step Code 桌面版",
+      "category": "Agent",
+      "summary": "阶跃星辰推出 Step Code 桌面版",
+      "whyItMatters": "Stepfun相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Stepfun",
+      "sourceDisplayName": "Stepfun",
+      "sourceUrl": "https://platform.stepfun.com/step-code",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 76,
+      "confidence": "medium",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n14",
+      "title": "Google DeepMind 为 Gemini 逐步推出密码分析护栏",
+      "category": "商业",
+      "summary": "Google DeepMind 为 Gemini 逐步推出密码分析护栏",
+      "whyItMatters": "该交易明确了Google方向的资金规模与估值锚点，影响对赛道空间的判断。",
+      "sourceName": "Google DeepMind",
+      "sourceDisplayName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini",
+        "DeepMind"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n2",
+      "title": "Google Antigravity 再次重置所有用户的 Gemini 额度",
+      "category": "模型",
+      "summary": "Google Antigravity 再次重置所有用户的 Gemini 额度",
+      "whyItMatters": "涉及Google的模型能力或供给变化，直接影响模型选型、接入成本与能力上限评估。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/_mohansolo/status/2137657618319728735",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n5",
+      "title": "Codex Cloud 支持开发并实时预览 iPhone 和 iPad App",
+      "category": "Agent",
+      "summary": "Codex Cloud 支持开发并实时预览 iPhone 和 iPad App",
+      "whyItMatters": "综合来源相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n11",
+      "title": "OpenAI Codex 发放新一轮节日额度重置",
+      "category": "Agent",
+      "summary": "OpenAI Codex 发放新一轮节日额度重置",
+      "whyItMatters": "OpenAI相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n6",
+      "title": "Kimi 正式开放 K3.2 Flash 模型 API",
+      "category": "Agent",
+      "summary": "Kimi 正式开放 K3.2 Flash 模型 API",
+      "whyItMatters": "Kimi相关的工具链进展，关系到自动化工作流能否稳定落地及接入方式选择。",
+      "sourceName": "Kimi",
+      "sourceDisplayName": "Kimi",
+      "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "Kimi"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n12",
+      "title": "OpenAI 声称证明数域上阿贝尔簇的完整 BSD 猜想",
+      "category": "研究",
+      "summary": "OpenAI 声称证明数域上阿贝尔簇的完整 BSD 猜想",
+      "whyItMatters": "该结果指向OpenAI方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "GitHub",
+      "sourceUrl": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": false
+    },
+    {
+      "id": "n13",
+      "title": "Hanwen Jiang 质疑 KV cache 问题被完全解决的说法",
+      "category": "研究",
+      "summary": "Hanwen Jiang 质疑 KV cache 问题被完全解决的说法",
+      "whyItMatters": "该结果指向综合来源方向的技术走向，通常领先产品化数月，用于判断投入方向。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/hanwenjiang1/status/2136764247548055990",
+      "publishedAt": "2026-12-28T01:21:27.000Z",
+      "impactScore": 70,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": false
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 19,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
