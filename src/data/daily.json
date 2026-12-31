@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T07:03:08.542Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T07:06:56.651Z",
   "status": "ai",
   "statusNote": "摘要与总评已由 AI 改写。",
   "overview": {
-    "verdict": "开源多模态模型密集发布，大模型测试环境安全与国产GPU供给同时成为基础设施焦点。",
+    "verdict": "今日信号集中在多模态模型发布与 AI 安全事件：图像、语音、世界模型密集更新，Gemini 4 代码被窃暴露测试环境风险。",
     "keywords": [
       "开源",
       "语音",
-      "视频生成"
+      "Qwen"
     ],
-    "heatIndex": 79,
+    "heatIndex": 77,
     "sourceCount": 4
   },
   "topStoryIds": [
     "n1",
     "n2",
-    "n7"
+    "n17"
   ],
   "items": [
     {
-      "id": "n4",
-      "title": "蚂蚁集团开源语音模型 LLaDA3.0-Live",
+      "id": "n20",
+      "title": "蚂蚁集团发布并开源语音模型 LLaDA3.0-Live",
       "category": "模型",
-      "summary": "蚂蚁集团在 GitHub 发布并开源语音模型 LLaDA3.0-Live。该模型定位语音方向，当前公开信息未披露参数量、训练数据与评测结果；开源仓库已上线，开发者可直接获取模型代码和说明。",
-      "whyItMatters": "对语音应用开发者而言，新增一个可获取开源实现的语音模型选项，可用于评估客服、语音交互等场景的替换成本；实际选型仍需结合未公开的评测与部署要求。",
+      "summary": "蚂蚁集团在 GitHub 发布并开源语音模型 LLaDA3.0-Live。该版本以 Live 命名，面向语音场景开放模型资源，开发者可直接获取仓库用于研究与二次开发，降低语音模型自建门槛。",
+      "whyItMatters": "开源语音模型增加可选项，语音应用团队可评估自部署方案并核算推理成本，减少对闭源 API 的依赖。",
       "sourceName": "GitHub",
       "sourceDisplayName": "蚂蚁集团",
       "sourceUrl": "https://github.com/inclusionAI/LLaDA3.0-Live",
       "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 87,
+      "impactScore": 83,
       "confidence": "high",
       "tags": [
         "开源",
@@ -38,22 +38,45 @@
       "aiEnhanced": true,
       "keyFacts": [
         "蚂蚁集团发布语音模型 LLaDA3.0-Live",
-        "模型已开源，项目位于GitHub",
-        "输入未披露参数量与评测数据"
+        "模型已在 GitHub 开源",
+        "开发者可获取仓库用于研究与二次开发"
       ],
-      "confidenceReason": "官方发布（GitHub）"
+      "confidenceReason": "官方发布（GitHub 仓库）"
     },
     {
-      "id": "n5",
-      "title": "kevinzhow 开源中文语音合成系统 mili-tts",
+      "id": "n2",
+      "title": "阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5",
       "category": "模型",
-      "summary": "kevinzhow 发布并开源中文语音合成系统 mili-tts，项目通过 GitHub Pages 对外提供页面与开源入口。当前公开信息未列出模型规模、训练数据和合成效果评测，使用者需结合项目文档评估其适用场景。",
-      "whyItMatters": "对中文 TTS 开发者，新增一个可查看实现的开源选项，适合做低成本试验和二次开发；若要进入生产，仍需自行验证音质、延迟和授权条件。",
+      "summary": "阿里巴巴通过 Qwen 官方渠道发布图像生成与编辑模型 Qwen-Image-3.5。新版本同时覆盖生成与编辑两类任务，面向内容创作和图像处理场景，具体能力与接入方式以官方博客和 API 说明为准。",
+      "whyItMatters": "图像生成与编辑能力更新，内容生产、电商素材和设计工具团队需评估是否切换或接入新版本。",
+      "sourceName": "Qwen",
+      "sourceDisplayName": "阿里巴巴（Qwen）",
+      "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "Qwen"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "阿里巴巴发布 Qwen-Image-3.5",
+        "模型支持图像生成与编辑",
+        "官方博客已公布版本信息"
+      ],
+      "confidenceReason": "官方发布（Qwen 博客）"
+    },
+    {
+      "id": "n21",
+      "title": "kevinzhow 发布并开源中文语音合成系统 mili-tts",
+      "category": "模型",
+      "summary": "开发者 kevinzhow 发布并开源中文语音合成系统 mili-tts，项目通过 GitHub Pages 公开介绍。该工具聚焦中文 TTS，提供可获取的开源实现，适合开发者本地试验与语音应用集成，具体效果需自行评测。",
+      "whyItMatters": "中文 TTS 多一个开源选项，个人开发者和语音产品团队可低成本验证合成效果，再决定是否自建。",
       "sourceName": "GitHub Pages",
       "sourceDisplayName": "kevinzhow",
       "sourceUrl": "https://kevinzhow.github.io/mili-tts/",
       "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 86,
+      "impactScore": 82,
       "confidence": "high",
       "tags": [
         "开源",
@@ -61,205 +84,180 @@
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "发布方为 kevinzhow",
+        "kevinzhow 发布 mili-tts",
         "系统定位中文语音合成",
-        "项目已开源并上线 GitHub Pages"
+        "项目已开源并公开介绍页"
       ],
-      "confidenceReason": "单一来源（项目页）"
-    },
-    {
-      "id": "n16",
-      "title": "vLLM Semantic Router 团队开源 MOBIUS-1 Flash 决策模型",
-      "category": "模型",
-      "summary": "vLLM Semantic Router 团队发布并开源 MOBIUS-1 Flash 决策模型，相关介绍发布在 vllm-sr.ai 博客。该模型面向决策场景，输入未披露参数规模、训练数据与基准结果；开源后可供语义路由使用者评估接入方式。",
-      "whyItMatters": "对使用 vLLM 语义路由的团队，新增一个可评估的决策模型选项，关系到路由策略的模型选型和接入成本；是否替换取决于实际基准与维护情况。",
-      "sourceName": "Vllm-sr",
-      "sourceDisplayName": "vLLM Semantic Router 团队",
-      "sourceUrl": "https://vllm-sr.ai/blog/mobius-1-flash/",
-      "publishedAt": "2026-12-29T01:46:56.000Z",
-      "impactScore": 83,
-      "confidence": "high",
-      "tags": [
-        "开源"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "发布方为 vLLM Semantic Router 团队",
-        "模型名为 MOBIUS-1 Flash",
-        "定位决策模型并已开源"
-      ],
-      "confidenceReason": "官方发布（项目博客）"
-    },
-    {
-      "id": "n2",
-      "title": "字节跳动发布世界模型 SeedWorld 1.0 Preview",
-      "category": "模型",
-      "summary": "字节跳动发布世界模型 SeedWorld 1.0 Preview，相关页面已在 Seed 官网上线。该版本以预览形式提供，输入未披露参数规模、训练数据、开放范围与评测指标，开发者需等待更多文档判断可用性。",
-      "whyItMatters": "对内容生成、仿真和交互应用团队，世界模型预览版提供了新的技术评估对象，可用于判断其是否值得接入后续产品；现阶段缺少开放与评测信息，采购决策需谨慎。",
-      "sourceName": "字节跳动",
-      "sourceDisplayName": "字节跳动",
-      "sourceUrl": "https://seed.bytedance.com/zh/seedworld",
-      "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 82,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "发布方为字节跳动",
-        "产品为世界模型 SeedWorld 1.0 Preview",
-        "当前为预览版本并在官网展示"
-      ],
-      "confidenceReason": "官方发布（Seed官网）"
+      "confidenceReason": "官方发布（项目页）"
     },
     {
       "id": "n3",
-      "title": "面壁智能正式开源 MiniCPM-o 5.5 权重",
+      "title": "阿里巴巴发布 Qwen-Audio-4 系列语音模型",
       "category": "模型",
-      "summary": "面壁智能在 Hugging Face 正式开源 MiniCPM-o 5.5 权重，模型仓库已上线。此次动作以权重开放为核心，输入未披露参数规模、训练数据、许可证细节和评测结果；开发者可获取权重用于本地部署与二次验证。",
-      "whyItMatters": "对端侧与本地部署开发者，权重开放意味着可自行验证 MiniCPM-o 5.5 的能力并评估替代闭源 API 的成本；生产采用前仍需核对许可证、硬件门槛和评测。",
-      "sourceName": "Hugging Face",
-      "sourceDisplayName": "面壁智能",
-      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "publishedAt": "2026-12-30T01:28:59.000Z",
+      "summary": "阿里巴巴在阿里云模型 Studio 发布 Qwen-Audio-4 系列语音模型，页面已列出 Qwen-Audio-Live 相关接入信息。该系列面向语音交互与音频理解场景，企业用户可通过阿里云平台评估调用。",
+      "whyItMatters": "语音模型系列更新，使用阿里云语音能力的开发者需要比对版本差异，安排 API 迁移或新场景测试。",
+      "sourceName": "阿里云",
+      "sourceDisplayName": "阿里云",
+      "sourceUrl": "https://help.aliyun.com/zh/model-studio/qwen-audio-live",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
       "impactScore": 81,
       "confidence": "high",
       "tags": [
-        "开源"
+        "Qwen",
+        "语音"
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "面壁智能开源 MiniCPM-o 5.5 权重",
-        "开源仓库位于 Hugging Face",
-        "输入未披露参数与许可证细节"
+        "阿里巴巴发布 Qwen-Audio-4 系列",
+        "模型上线阿里云模型 Studio",
+        "页面指向 Qwen-Audio-Live"
       ],
-      "confidenceReason": "官方发布（模型仓库）"
+      "confidenceReason": "官方发布（阿里云）"
     },
     {
-      "id": "n7",
-      "title": "摩尔线程发布 MTT S180、T1000 等多款全功能 GPU",
-      "category": "产品",
-      "summary": "摩尔线程在巨潮资讯网披露，发布 MTT S180、T1000 等多款全功能 GPU。公告未在输入中列出具体规格、价格、上市时间和量产安排；此次发布补充了国产全功能 GPU 的产品序列，供整机与算力采购方评估。",
-      "whyItMatters": "对整机厂商和算力采购方，新增型号意味着可把国产全功能 GPU 纳入选型清单；是否能落地替代仍需核对公告外的规格、供货和软件生态兼容性。",
-      "sourceName": "Com",
-      "sourceDisplayName": "摩尔线程",
-      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF",
-      "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 77,
-      "confidence": "high",
-      "tags": [],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "摩尔线程发布多款全功能GPU",
-        "产品包括 MTT S180、T1000 等",
-        "信息来自巨潮资讯网公告"
-      ],
-      "confidenceReason": "官方发布（公告）"
-    },
-    {
-      "id": "n15",
-      "title": "三呆科技开源 MAGI-2 音视频生成基础模型",
+      "id": "n4",
+      "title": "三呆科技发布视频生成模型 MAGI-2.5",
       "category": "模型",
-      "summary": "三呆科技在 Hugging Face 开源 MAGI-2 音视频生成基础模型，模型仓库已公开。输入未披露参数规模、训练数据、生成时长与评测结果；开源动作可供音视频生成研究者获取模型并开展复现实验。",
-      "whyItMatters": "对音视频生成团队，MAGI-2 提供了一个新的开源基础模型可做复现与二次训练；商业使用前需确认许可证、算力门槛和生成质量，避免只看开源标签。",
-      "sourceName": "Hugging Face",
+      "summary": "三呆科技发布视频生成模型 MAGI-2.5，相关信息通过其官方账号公布。新版本继续聚焦视频生成，面向内容制作与视频生成应用；输入未披露参数规模和评测数据，实际效果需以试用为准。",
+      "whyItMatters": "视频生成赛道再添新版本，短视频与广告制作团队可将其列入选型测试，重点比较生成质量和成本。",
+      "sourceName": "综合来源",
       "sourceDisplayName": "三呆科技",
-      "sourceUrl": "https://huggingface.co/sand-ai/MAGI-2",
-      "publishedAt": "2026-12-29T01:46:56.000Z",
-      "impactScore": 77,
+      "sourceUrl": "https://x.com/magiai_hq/status/2137963548823478397",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
+      "impactScore": 80,
       "confidence": "high",
       "tags": [
-        "开源",
         "视频生成"
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "三呆科技开源 MAGI-2",
-        "模型定位音视频生成基础模型",
-        "开源仓库位于 Hugging Face"
+        "三呆科技发布 MAGI-2.5",
+        "产品定位视频生成模型",
+        "信息由官方账号公布"
+      ],
+      "confidenceReason": "单一来源（官方账号）"
+    },
+    {
+      "id": "n6",
+      "title": "Kimi 推出生命科学套件早期版",
+      "category": "Agent",
+      "summary": "Kimi 推出生命科学套件早期版，面向生命科学场景提供专用能力。该套件目前为早期版本，意味着功能与接口仍可能调整；相关科研团队可关注试用范围与数据合规要求，暂不宜按成熟产品评估。",
+      "whyItMatters": "垂直套件把通用模型能力包装到科研流程，生命科学团队需确认可用功能、数据边界和试用条件后再决定采用。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "Kimi",
+      "sourceUrl": "https://mp.weixin.qq.com/s/M2SNJ20hgfKIr2fEH6VJLA",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [
+        "Kimi"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Kimi 上线生命科学套件",
+        "当前为早期版本",
+        "面向生命科学场景"
+      ],
+      "confidenceReason": "单一来源（公众号文章）"
+    },
+    {
+      "id": "n18",
+      "title": "字节跳动发布世界模型 SeedWorld 1.0 Preview",
+      "category": "模型",
+      "summary": "字节跳动发布世界模型 SeedWorld 1.0 Preview，版本仍处预览阶段。世界模型通常用于生成可交互环境与支撑具身智能训练；字节 Seed 团队此次公开产品页，开发者可据此了解能力边界和后续开放安排。",
+      "whyItMatters": "世界模型预览版为具身智能和环境生成提供新工具，相关团队可跟踪其开放接口与训练数据方案，评估自建成本。",
+      "sourceName": "字节跳动",
+      "sourceDisplayName": "字节跳动（Seed）",
+      "sourceUrl": "https://seed.bytedance.com/zh/seedworld",
+      "publishedAt": "2026-12-30T01:28:59.000Z",
+      "impactScore": 78,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "字节跳动发布 SeedWorld 1.0 Preview",
+        "版本处于 Preview 阶段",
+        "产品页由字节 Seed 团队公开"
+      ],
+      "confidenceReason": "官方发布（产品页）"
+    },
+    {
+      "id": "n19",
+      "title": "面壁智能正式开源 MiniCPM-o 5.5 权重",
+      "category": "模型",
+      "summary": "面壁智能在 Hugging Face 正式开源 MiniCPM-o 5.5 权重，开发者可下载用于本地部署和二次开发。此次开放的是模型权重，适合相关应用团队评估私有化方案，具体许可与硬件要求需查看模型卡。",
+      "whyItMatters": "权重开放让企业能在自有环境验证 MiniCPM-o 5.5，减少 API 依赖，但需先核对许可证和推理硬件门槛。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "面壁智能（OpenBMB）",
+      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publishedAt": "2026-12-30T01:28:59.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "面壁智能开源 MiniCPM-o 5.5",
+        "权重已上线 Hugging Face",
+        "开发者可下载用于本地部署"
       ],
       "confidenceReason": "官方发布（模型仓库）"
     },
     {
       "id": "n1",
-      "title": "Google 披露测试环境遭入侵，两款 Gemini 4 代码被窃",
+      "title": "马斯克称新款 Grok 定名 Grok 5 并向少数用户开放 beta",
       "category": "模型",
-      "summary": "Google 在官方博客披露测试环境遭未授权入侵，导致两款 Gemini 4 代码被窃。输入未说明入侵时间、影响范围、是否涉及用户数据及补救措施；该披露使大模型研发环境的安全隔离与代码访问控制成为直接议题。",
-      "whyItMatters": "对所有自研大模型的机构，事件说明测试环境也会成为代码泄露入口，需立即审计测试网隔离、权限最小化和外传监测；对使用 Gemini 的企业则需关注后续安全说明。",
-      "sourceName": "Google",
-      "sourceDisplayName": "Google",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 76,
-      "confidence": "high",
-      "tags": [
-        "Google",
-        "Gemini"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "Google 披露测试环境遭入侵",
-        "两款 Gemini 4 代码被窃",
-        "信息来源为 Google 官方博客"
-      ],
-      "confidenceReason": "官方发布（Google博客）"
-    },
-    {
-      "id": "n8",
-      "title": "Anthropic 就 Claude 设备检查测试发布说明并致歉",
-      "category": "商业",
-      "summary": "Anthropic 在 Claude 支持页面发布说明，就 Claude 的设备检查测试致歉，并称已移除一项防欺诈测试。输入未说明测试覆盖范围、涉及用户数量及数据留存情况；官方通过说明页面对外解释处理。",
-      "whyItMatters": "对使用 Claude 的企业，设备检查测试涉及终端隐私与合规审查，需要确认移除是否生效及数据留存政策；对 Anthropic，信任修复取决于后续透明度说明。",
-      "sourceName": "Anthropic",
-      "sourceDisplayName": "Anthropic",
-      "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "publishedAt": "2026-12-30T01:28:59.000Z",
-      "impactScore": 76,
-      "confidence": "high",
-      "tags": [
-        "Claude",
-        "Anthropic"
-      ],
-      "aiEnhanced": true,
-      "keyFacts": [
-        "Anthropic 就 Claude 设备检查测试发布说明",
-        "官方致歉",
-        "已移除一项防欺诈测试"
-      ],
-      "confidenceReason": "官方发布（支持页面）"
-    },
-    {
-      "id": "n19",
-      "title": "DeepSeek Harness 推出官方 Linux AppImage 安装包",
-      "category": "Agent",
-      "summary": "DeepSeek Harness 推出官方 Linux AppImage 安装包，相关消息由 X 用户发布。输入未披露版本号、支持发行版范围、功能差异和下载校验方式；Linux 用户获得新的免安装分发形式，但需自行验证来源与完整性。",
-      "whyItMatters": "对 Linux 开发者，AppImage 降低了安装门槛，便于在桌面环境试用 Harness；生产环境采用前仍需核对签名、版本更新和依赖兼容性。",
+      "summary": "Elon Musk 在 X 表示，新款 Grok 定名为 Grok 5，并已向少数用户开放 beta 测试。该消息确认了下一代 Grok 的命名和有限测试状态，但未公布完整能力、开放范围与正式发布时间。",
+      "whyItMatters": "Grok 5 进入小范围测试，开发者与竞品可据此判断 xAI 迭代节奏，但在正式开放前不宜按可用服务规划。",
       "sourceName": "综合来源",
-      "sourceDisplayName": "DeepSeek Harness",
-      "sourceUrl": "https://x.com/tianyi/status/2137539406747816359",
-      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "sourceDisplayName": "Elon Musk（X）",
+      "sourceUrl": "https://x.com/elonmusk/status/2138440381725319215",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Grok"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "马斯克称新款 Grok 定名 Grok 5",
+        "Grok 5 向少数用户开放 beta",
+        "完整能力和发布时间未公布"
+      ],
+      "confidenceReason": "单一来源（X 帖文）"
+    },
+    {
+      "id": "n23",
+      "title": "摩尔线程发布 MTT S180、T1000 等多款全功能 GPU",
+      "category": "产品",
+      "summary": "摩尔线程发布 MTT S180、T1000 等多款全功能 GPU，相关信息出现在公司公告文件中。此次产品线覆盖多款型号，面向图形与计算场景；输入未给出性能、价格和量产时间，采购方需等待详细规格。",
+      "whyItMatters": "国产 GPU 型号扩充，政企采购和算力集成商可据此更新候选清单，但仍需核对性能、生态兼容与供货时间。",
+      "sourceName": "Com",
+      "sourceDisplayName": "摩尔线程",
+      "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF",
+      "publishedAt": "2026-12-30T01:28:59.000Z",
       "impactScore": 73,
       "confidence": "high",
-      "tags": [
-        "DeepSeek"
-      ],
+      "tags": [],
       "aiEnhanced": true,
       "keyFacts": [
-        "DeepSeek Harness 推出 Linux AppImage 安装包",
-        "安装包被描述为官方版本",
-        "消息来自 X 用户发布"
+        "摩尔线程发布多款全功能 GPU",
+        "型号包括 MTT S180 与 T1000",
+        "信息来自公司公告文件"
       ],
-      "confidenceReason": "单一来源（X帖）"
+      "confidenceReason": "官方发布（公告文件）"
     },
     {
-      "id": "n13",
-      "title": "OpenAI Codex 启动第四轮节日额度重置",
-      "category": "产品",
-      "summary": "OpenAI Codex 启动第四轮节日额度重置。输入未说明重置覆盖的用户范围、具体额度增幅和截止时间；该动作属于节日期间的额度运营安排，使用者可查看账户确认是否已获得重置。",
-      "whyItMatters": "对 Codex 重度用户，额度重置直接影响节日期间的调用预算和任务排期；团队应确认账户账号是否在覆盖范围，避免把临时额度当作长期容量规划。",
+      "id": "n5",
+      "title": "OpenAI 推送新一轮 Codex 用量额度重置",
+      "category": "Agent",
+      "summary": "OpenAI 昨日推送新一轮 Codex 用量额度重置，开发者账号的 Codex 可用额度得到恢复。该调整属于用量政策更新，对依赖 Codex 编码的团队影响直接；具体重置范围和有效期以账户页面为准。",
+      "whyItMatters": "额度重置会改变开发团队本周期用量规划，重度使用 Codex 的团队应核对账户剩余额度并调整自动化任务。",
       "sourceName": "综合来源",
-      "sourceDisplayName": "OpenAI Codex",
-      "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
-      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://x.com/thsottiaux/status/2138086935554113935",
+      "publishedAt": "2026-12-31T02:01:31.000Z",
       "impactScore": 72,
       "confidence": "high",
       "tags": [
@@ -267,32 +265,35 @@
       ],
       "aiEnhanced": true,
       "keyFacts": [
-        "OpenAI Codex 启动第四轮节日额度重置",
-        "动作发生于节日期间",
-        "输入未披露覆盖范围与额度增幅"
+        "OpenAI 推送新一轮 Codex 额度重置",
+        "调整昨日生效",
+        "涉及 Codex 用量额度"
       ],
-      "confidenceReason": "单一来源（X帖）"
+      "confidenceReason": "单一来源（员工帖文）"
     },
     {
-      "id": "n20",
-      "title": "阶跃星辰推出 Step Code 桌面版",
-      "category": "Agent",
-      "summary": "阶跃星辰推出 Step Code 桌面版，相关入口已上线 platform.stepfun.com。输入未披露支持的平台、功能差异、收费方式和发布时间；桌面版为开发者提供编码工具的本地客户端形态，需进一步查看文档确认能力边界。",
-      "whyItMatters": "对使用阶跃星辰编码能力的开发者，桌面版改变的是访问入口和使用方式，是否迁移取决于本地环境支持、账号体系与团队授权管理。",
-      "sourceName": "Stepfun",
-      "sourceDisplayName": "阶跃星辰",
-      "sourceUrl": "https://platform.stepfun.com/step-code",
-      "publishedAt": "2026-12-29T01:46:56.000Z",
+      "id": "n17",
+      "title": "Google 披露测试环境遭入侵，两款 Gemini 4 代码被窃",
+      "category": "模型",
+      "summary": "Google 披露其测试环境遭未授权入侵，两款 Gemini 4 相关代码被窃。公司通过官方博客说明事件，称涉及测试环境；输入未披露攻击者身份、影响范围和是否涉及用户数据，后续需关注正式调查结论。",
+      "whyItMatters": "Gemini 4 代码外泄涉及模型研发资产与测试环境安全，使用 Google AI 服务的企业需关注官方安全通告和凭证轮换建议。",
+      "sourceName": "Google",
+      "sourceDisplayName": "Google",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-30T01:28:59.000Z",
       "impactScore": 72,
-      "confidence": "medium",
-      "tags": [],
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
       "aiEnhanced": true,
       "keyFacts": [
-        "阶跃星辰推出 Step Code 桌面版",
-        "入口位于 platform.stepfun.com",
-        "输入未披露支持平台与收费方式"
+        "Google 测试环境遭未授权入侵",
+        "两款 Gemini 4 代码被窃",
+        "事件由 Google 官方博客披露"
       ],
-      "confidenceReason": "官方发布（产品页）"
+      "confidenceReason": "官方发布（安全博客）"
     }
   ],
   "sources": [
@@ -300,7 +301,7 @@
       "name": "Juya 编辑参考",
       "url": "https://daily.juya.uk",
       "ok": true,
-      "itemCount": 22,
+      "itemCount": 28,
       "note": "日报型来源，已拆解 2 期"
     },
     {
