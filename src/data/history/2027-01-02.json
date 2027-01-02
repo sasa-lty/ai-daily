@@ -1,0 +1,324 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:57:37.048Z",
+  "status": "ai",
+  "statusNote": "摘要与总评已由 AI 改写。",
+  "overview": {
+    "verdict": "隐私与安全事件集中：Anthropic 致歉、Codex Desktop 误传代码；模型侧 Xing4.1-Flash 开源。",
+    "keywords": [
+      "DeepSeek",
+      "OpenAI",
+      "Gemini"
+    ],
+    "heatIndex": 75,
+    "sourceCount": 4
+  },
+  "topStoryIds": [
+    "n1",
+    "n7",
+    "n10"
+  ],
+  "items": [
+    {
+      "id": "n10",
+      "title": "中电信人工智能科技开源 Xing4.1-Flash 模型",
+      "category": "模型",
+      "summary": "中电信人工智能科技发布并开源 Xing4.1-Flash 模型，相关页面位于 Hugging Face。输入未披露参数规模、上下文长度或基准成绩；该发布使开发者可获取模型权重，并在本地或私有化环境评估使用。",
+      "whyItMatters": "开放权重让中小团队和政企可在私有环境评估国产 Flash 级模型，降低对闭源 API 的单一依赖，但缺少参数与评测披露会增加选型验证成本。",
+      "sourceName": "Hugging Face",
+      "sourceDisplayName": "中电信人工智能科技",
+      "sourceUrl": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 82,
+      "confidence": "high",
+      "tags": [
+        "开源"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "中电信人工智能科技发布 Xing4.1-Flash",
+        "模型已开源，页面位于 Hugging Face",
+        "输入未披露参数规模和基准成绩"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n3",
+      "title": "DeepSeek Harness 发布 v0.4.1-alpha.2 更新",
+      "category": "Agent",
+      "summary": "DeepSeek Harness 在 GitHub 发布 v0.4.1-alpha.2 更新，版本仍为 alpha 阶段。发布页提供下载与变更入口，但输入未给出具体功能、修复项或兼容性说明；使用方需先核对发布说明再决定是否升级。",
+      "whyItMatters": "Harness 仍处 alpha，升级风险高于稳定版；依赖其编排 Agent 的团队应核对发布说明并保留回滚，避免生产流水线被未披露变更影响。",
+      "sourceName": "GitHub",
+      "sourceDisplayName": "DeepSeek",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
+      "publishedAt": "2027-01-02T01:00:44.000Z",
+      "impactScore": 81,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "DeepSeek Harness 发布 v0.4.1-alpha.2",
+        "版本仍为 alpha 阶段",
+        "发布来源为 GitHub"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n4",
+      "title": "Arcee AI 发布 Neo-Flash-Base 与 Neo-Lite-Base",
+      "category": "模型",
+      "summary": "Arcee AI 发布 Neo-Flash-Base 和 Neo-Lite-Base 两款基础模型，官方博客介绍其定位。输入未给出参数规模、许可条款或基准数据；关注点在于 Arcee 扩充 Flash/Lite 产品线后，开发者能否获得新的基座选择。",
+      "whyItMatters": "Arcee 补上 Base 级模型后，Flash/Lite 产品线更完整；使用其托管或权重服务的团队需核对许可与性能，才能判断是否替换现有基座。",
+      "sourceName": "Arcee",
+      "sourceDisplayName": "Arcee AI",
+      "sourceUrl": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publishedAt": "2027-01-02T01:00:44.000Z",
+      "impactScore": 80,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Arcee AI 发布 Neo-Flash-Base",
+        "同时发布 Neo-Lite-Base",
+        "来源为 Arcee 官方博客"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n8",
+      "title": "OpenAI Codex 团队成员 Tibo 宣布完成全量用量重置",
+      "category": "Agent",
+      "summary": "OpenAI Codex 团队成员 Tibo 通过社交平台宣布完成全量用量重置。该动作面向 Codex 相关用量，但输入未说明重置范围、适用账户或持续时间；对高频使用 Codex 的开发者而言，短期配额压力得到缓解。",
+      "whyItMatters": "用量重置直接缓解 Codex 高频用户的短期配额约束，但未说明适用范围，团队仍需按账户实测额度，避免把临时重置当作容量承诺。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "OpenAI Codex",
+      "sourceUrl": "https://x.com/thsottiaux/status/2138805081932001443",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 77,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI Codex 团队成员 Tibo 宣布消息",
+        "完成全量用量重置",
+        "消息来自其社交平台帖文"
+      ],
+      "confidenceReason": "单一来源，社交帖"
+    },
+    {
+      "id": "n1",
+      "title": "Anthropic 工程负责人就 Claude 隐私事件致歉",
+      "category": "安全",
+      "summary": "Anthropic 工程负责人就 Claude 隐私事件公开致歉。输入未披露事件细节、受影响用户规模或补救方案；该表态将 Claude 的隐私处理与工程责任置于台面，企业客户在采购与部署前会追问数据边界和审计安排。",
+      "whyItMatters": "隐私事件致歉会提高企业客户对 Claude 数据边界的审查要求；采购团队应追问事件范围与补救措施，再决定是否把 Claude 用于敏感业务。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "Anthropic",
+      "sourceUrl": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "publishedAt": "2027-01-02T01:00:44.000Z",
+      "impactScore": 76,
+      "confidence": "high",
+      "tags": [
+        "Claude",
+        "Anthropic"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Anthropic 工程负责人就隐私事件致歉",
+        "事件涉及 Claude",
+        "来源为 Anthropic 社交账号"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n2",
+      "title": "Google Antigravity 重置所有 Gemini 额度",
+      "category": "Agent",
+      "summary": "Google Antigravity 宣布重置所有 Gemini 额度。输入未说明额度类型、重置幅度或适用账户范围；对依赖 Antigravity 调用 Gemini 的开发者而言，此次重置直接关系到近期配额可用性，需核对控制台到账情况。",
+      "whyItMatters": "额度重置影响依赖 Antigravity 的 Gemini 调用计划；开发者应尽快核对到账额度并调整配额分配，避免因临时重置打乱成本与限流安排。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "Google Antigravity",
+      "sourceUrl": "https://x.com/_mohansolo/status/2139131737057951781",
+      "publishedAt": "2027-01-02T01:00:44.000Z",
+      "impactScore": 75,
+      "confidence": "high",
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Google Antigravity 重置 Gemini 额度",
+        "重置范围覆盖所有 Gemini 额度",
+        "消息来自相关成员社交帖文"
+      ],
+      "confidenceReason": "单一来源，社交帖"
+    },
+    {
+      "id": "n11",
+      "title": "Agnes AI 发布 Agnes 3.1 系列多模态模型",
+      "category": "模型",
+      "summary": "Agnes AI 发布 Agnes 3.1 系列多模态模型，并给出 Agnes 3.1 Flash 文档入口。输入未列出参数规模、模态支持清单或基准成绩；该系列面向需要多模态能力的开发者，实际影响取决于 API 可用性与定价。",
+      "whyItMatters": "多模态模型文档先上线，开发者可据此判断 API 接入成本；缺少参数与评测披露意味着选型需自行跑任务验证，不能只看系列名称。",
+      "sourceName": "Agnes-ai",
+      "sourceDisplayName": "Agnes AI",
+      "sourceUrl": "https://agnes-ai.com/en/docs/agnes-31-flash",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 74,
+      "confidence": "high",
+      "tags": [
+        "多模态"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "Agnes AI 发布 Agnes 3.1 系列",
+        "系列包含多模态模型",
+        "文档入口为 Agnes 3.1 Flash"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n12",
+      "title": "River AI 发布 River-1-Base 并开放权重",
+      "category": "模型",
+      "summary": "River AI 发布基础模型 River-1-Base 并开放权重。输入未披露参数规模、训练数据、许可证或评测结果；开放权重意味着开发者可下载并自行部署评估，但是否适合生产仍需核对许可条款和性能数据。",
+      "whyItMatters": "开放权重让团队可自托管评估 River-1-Base，减少 API 依赖；但许可证和性能未披露，生产采用前需完成合规审查与基准测试。",
+      "sourceName": "River",
+      "sourceDisplayName": "River AI",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 73,
+      "confidence": "high",
+      "tags": [],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "River AI 发布 River-1-Base",
+        "模型为基础模型",
+        "已开放权重"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n5",
+      "title": "用户称调用 Gemini 4 Neon 疑似被静默切换至轻量模型",
+      "category": "模型",
+      "summary": "有用户发帖称，调用 Gemini 4 Neon 时疑似被静默切换至轻量模型。该说法仅有单一社交平台帖文，未给出请求日志、账户信息或 Google 回应；若属实，会影响开发者对模型路由透明度和输出一致性的判断。",
+      "whyItMatters": "若静默路由属实，开发者的提示词与评测结果会因后端模型变化而漂移；在 Google 回应前，关键任务应记录模型版本并做输出抽检。",
+      "sourceName": "综合来源",
+      "sourceDisplayName": "综合来源",
+      "sourceUrl": "https://x.com/Enigmatograph/status/2138716699830755676",
+      "publishedAt": "2027-01-02T01:00:44.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Gemini"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "用户称调用 Gemini 4 Neon 出现异常",
+        "疑似被静默切换至轻量模型",
+        "目前仅有单一社交平台帖文"
+      ],
+      "confidenceReason": "传闻待证"
+    },
+    {
+      "id": "n6",
+      "title": "SpaceXSI 开放 Grok 5 Beta 测试申请",
+      "category": "模型",
+      "summary": "SpaceXSI 开放 Grok 5 Beta 测试申请，相关入口位于 Grok 网站。输入未说明开放地区、申请门槛、收费方式或测试期限；对开发者与高频用户而言，这是提前接触 Grok 5 能力的窗口，但正式可用性仍待确认。",
+      "whyItMatters": "Beta 申请让开发者和高频用户提前验证 Grok 5；但地区和收费未明，团队不宜据此调整生产模型路线，应先确认准入与配额。",
+      "sourceName": "Grok",
+      "sourceDisplayName": "SpaceXSI",
+      "sourceUrl": "https://grok.com/grok-5-beta",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 72,
+      "confidence": "high",
+      "tags": [
+        "Grok"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "SpaceXSI 开放 Grok 5 Beta 测试申请",
+        "申请入口位于 Grok 网站",
+        "输入未说明地区与收费"
+      ],
+      "confidenceReason": "官方发布"
+    },
+    {
+      "id": "n7",
+      "title": "OpenAI 确认 Codex Desktop 曾误传本地代码",
+      "category": "产品",
+      "summary": "OpenAI 确认 Codex Desktop 曾误传本地代码。输入未说明误传范围、发生时间、受影响文件类型及修复版本；该确认把桌面端编码助手的本地文件访问与上传边界推上台面，企业需复核代码仓库和终端使用策略。",
+      "whyItMatters": "桌面编码助手误传本地代码会触发企业代码外泄审查；使用 Codex Desktop 的团队应检查上传日志、收紧仓库权限并确认修复版本。",
+      "sourceName": "Mooth",
+      "sourceDisplayName": "OpenAI",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 71,
+      "confidence": "high",
+      "tags": [
+        "OpenAI"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "OpenAI 确认 Codex Desktop 曾误传本地代码",
+        "事件涉及本地代码被误传",
+        "来源为 Mooth 博客"
+      ],
+      "confidenceReason": "单一来源，博客"
+    },
+    {
+      "id": "n9",
+      "title": "WorkBuddy 为 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 开启限免",
+      "category": "Agent",
+      "summary": "WorkBuddy 为 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 开启限免。输入未说明限免额度、截止时间或适用用户；对希望低成本试用这两款模型的个人与团队而言，可直接在 WorkBuddy 内评估其编码或对话表现。",
+      "whyItMatters": "限免降低两款 Flash 模型试用门槛，个人和小团队可在 WorkBuddy 内对比编码与对话效果；但截止时间未明，不能据此制定长期成本计划。",
+      "sourceName": "腾讯",
+      "sourceDisplayName": "WorkBuddy",
+      "sourceUrl": "https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw?poc_token=HIn7NWujXHq-ACZDU5XXCoNs2I3XHf8E8fxOVOLs",
+      "publishedAt": "2027-01-01T01:56:13.000Z",
+      "impactScore": 69,
+      "confidence": "high",
+      "tags": [
+        "DeepSeek"
+      ],
+      "aiEnhanced": true,
+      "keyFacts": [
+        "WorkBuddy 开启限免",
+        "覆盖 DeepSeek-V4.1-Flash",
+        "覆盖 GLM-5.3-Flash"
+      ],
+      "confidenceReason": "官方发布"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Juya 编辑参考",
+      "url": "https://daily.juya.uk",
+      "ok": true,
+      "itemCount": 17,
+      "note": "日报型来源，已拆解 2 期"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "ok": true,
+      "itemCount": 20
+    }
+  ]
+}
